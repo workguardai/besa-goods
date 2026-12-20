@@ -94,4 +94,22 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/teedosen-set/"/>
   </url>
+  <url>
+    <loc>https://besagoods.com/de/impressum/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/impressum/"/>
+  </url>
+  <url>
+    <loc>https://besagoods.com/de/widerruf/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/widerruf/"/>
+  </url>
+  <url>
+    <loc>https://besagoods.com/de/agb/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/agb/"/>
+  </url>
 </urlset>

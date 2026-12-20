@@ -38,8 +38,11 @@ PAGES = [
     ('privacy.html', 'privacy.html', 'privacy', LANGS),
     ('albanischer-bergtee.html', 'albanischer-bergtee/index.html', 'albanischer-bergtee/', ['de']),
     ('teedosen-set.html', 'teedosen-set/index.html', 'teedosen-set/', ['de']),
+    ('impressum.html', 'impressum/index.html', 'impressum/', ['de']),
+    ('widerruf.html', 'widerruf/index.html', 'widerruf/', ['de']),
+    ('agb.html', 'agb/index.html', 'agb/', ['de']),
 ]
-SITEMAP_PRIORITY = {'': '1.0', 'albanischer-bergtee/': '0.8', 'teedosen-set/': '0.8', 'essentials': '0.7', 'privacy': '0.2'}
+SITEMAP_PRIORITY = {'': '1.0', 'albanischer-bergtee/': '0.8', 'teedosen-set/': '0.8', 'impressum/': '0.2', 'widerruf/': '0.2', 'agb/': '0.2', 'essentials': '0.7', 'privacy': '0.2'}
 
 
 def page_url(lang, path):
