@@ -124,7 +124,8 @@ Business base: Barcelona (Placa del Mercat 24, pral 3, 08018; address shown in t
 ## Jar set (Teedosen-Set)
 
 - EUR 39 incl. shipping, Germany only, Stripe Payment Link
-  `https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02`, delivery ~2–3 weeks, 14-day
+  `https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02?locale=de` (`locale=de`
+  always opens the checkout in German), delivery ~2–3 weeks, 14-day
   withdrawal. "Jetzt kaufen" must keep the note "Weiter zur Zahlungsseite von
   Stripe. Die Bestellung ist dort zahlungspflichtig." next to it.
 
