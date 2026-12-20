@@ -218,7 +218,7 @@ def json_ld(lang):
         '@graph': [
             {'@type': 'Organization', '@id': f'{SITE}/#organization', 'name': 'Besa Goods',
              'url': f'{SITE}/', 'email': 'besasonos@gmail.com',
-             'address': {'@type': 'PostalAddress', 'addressLocality': 'Madrid', 'addressCountry': 'ES'}},
+             'address': {'@type': 'PostalAddress', 'addressLocality': 'Barcelona', 'addressCountry': 'ES'}},
             {'@type': 'WebSite', '@id': f'{SITE}/#website', 'url': f'{SITE}/', 'name': 'Besa Goods',
              'inLanguage': ['en', 'de', 'sq'], 'publisher': {'@id': f'{SITE}/#organization'}},
             {'@type': 'Product', '@id': f'{home}#caj-mali', 'name': name, 'description': desc,
