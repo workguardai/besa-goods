@@ -331,9 +331,22 @@
   .sticky-cta::before { content:''; position:absolute; left:0; right:0; top:0; height:1px; background:var(--prism); opacity:.7; }
   .sticky-cta b { font-family:var(--serif); font-size:1.12rem; font-weight:700; }
 }
-.jar-band{ background:#8E1F1B; color:#FAF7F2; }
-.jar-band-inner{ max-width:1100px; margin:0 auto; padding:.8rem 1.5rem; display:flex; gap:1rem; align-items:center; justify-content:center; flex-wrap:wrap; font-size:.86rem; }
-.jar-band .btn{ background:#FAF7F2; color:#8E1F1B; }
+.jar-hero{ position:relative; color:#FAF7F2; background:radial-gradient(120% 120% at 75% 30%, #A6261F 0%, #8E1F1B 40%, #3B0B0A 100%); overflow:hidden; }
+.jar-hero::before{ content:''; position:absolute; inset:0; background:var(--folk-gold); opacity:.9; pointer-events:none; }
+.jh-in{ position:relative; max-width:1100px; margin:0 auto; padding:3rem 1.5rem; display:grid; grid-template-columns:1.2fr .8fr; gap:2.5rem; align-items:center; }
+.jh-eyebrow{ font-size:.7rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:#DDB94E; margin:0 0 .6rem; }
+.jar-hero h2{ font-family:var(--serif); font-weight:700; font-size:clamp(2.6rem,7vw,4.6rem); line-height:.98; margin:0 0 1rem; color:#FAF7F2; }
+.jar-hero h2 em{ display:block; font-style:italic; font-weight:600; color:#DDB94E; font-size:.5em; margin-top:.3em; }
+.jh-lead{ max-width:480px; line-height:1.8; color:rgba(250,247,242,.9); margin:0 0 1.2rem; }
+.jh-facts{ list-style:none; padding:0; margin:0 0 1.4rem; display:flex; flex-wrap:wrap; gap:1rem 1.8rem; }
+.jh-facts li{ font-size:.74rem; letter-spacing:.06em; color:rgba(250,247,242,.85); }
+.jh-facts b{ display:block; font-family:var(--serif); font-size:1.35rem; letter-spacing:0; color:#DDB94E; }
+.jh-actions{ display:flex; flex-wrap:wrap; gap:10px; }
+.jh-buy{ background:#FAF7F2; color:#8E1F1B; font-weight:600; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; padding:.95rem 1.8rem; border-radius:999px; text-decoration:none; }
+.jh-more{ border:1.5px solid #DDB94E; color:#FAF7F2; font-weight:500; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; padding:.95rem 1.6rem; border-radius:999px; text-decoration:none; }
+.jh-note{ font-size:.74rem; margin:.8rem 0 0; color:rgba(250,247,242,.8); }
+.jh-img{ width:100%; max-width:340px; height:auto; aspect-ratio:4/5; object-fit:cover; justify-self:center; border-radius:999px 999px 28px 28px; border:3px solid #DDB94E; box-shadow:0 30px 70px rgba(0,0,0,.5), 0 0 0 10px rgba(221,185,78,.14); }
+@media(max-width:800px){ .jh-in{ grid-template-columns:1fr; padding:2rem 1.25rem 2.5rem; } .jh-img{ order:-1; max-width:240px; } }
 </style>
 </head>
 <body>
@@ -372,6 +385,7 @@
 <main id="main">
 
 <!-- ── HERO ── -->
+
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-text">
     <p class="pre-badge"><span class="pre-dot" aria-hidden="true"></span>
@@ -447,7 +461,6 @@
 </section>
 
 <section class="gift-teaser" aria-label="Gift ideas"><div class="gift-teaser-inner"><svg class="folk-star" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 6.3L21 4.6l-2.7 6.4L24 12l-5.7 1 2.7 6.4-6.4-2.7L12 23l-2.6-6.3L3 19.4l2.7-6.4L0 12l5.7-1L3 4.6l6.4 2.7Z" fill="currentColor"/></svg><p><strong><span class="en">Holiday gift ideas</span></strong> <span class="en">Tea, teapots and everything for Albanian coffee.</span></p><a class="btn btn-sm gift-teaser-btn" href="#gifts"><span class="en">See gift ideas</span></a></div></section>
-
 
 <!-- ── SHOP ── -->
 <section class="section shop" id="shop" aria-labelledby="shop-title">
