@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Çaj Mali shqiptar — Kërkojeni online | Besa Goods</title>
-<meta name="description" content="Çaj mali shqiptar i mbledhur i egër në Alpet Shqiptare. Kërkojeni online, pa pagesë derisa porosia të konfirmohet. Plus çajnikë dhe vegla për kafe shqiptare.">
+<meta name="description" content="Çaj mali shqiptar i mbledhur i egër në Alpet Shqiptare. Kërkojeni online, pa pagesë derisa porosia të konfirmohet.">
 <link rel="canonical" href="https://besagoods.com/sq/">
 <link rel="alternate" hreflang="en" href="https://besagoods.com/">
 <link rel="alternate" hreflang="de" href="https://besagoods.com/de/">
@@ -17,7 +17,7 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Çaj Mali shqiptar — Kërkojeni online | Besa Goods">
-<meta property="og:description" content="Çaj mali shqiptar i mbledhur i egër në Alpet Shqiptare. Kërkojeni online, pa pagesë derisa porosia të konfirmohet. Plus çajnikë dhe vegla për kafe shqiptare.">
+<meta property="og:description" content="Çaj mali shqiptar i mbledhur i egër në Alpet Shqiptare. Kërkojeni online, pa pagesë derisa porosia të konfirmohet.">
 <meta property="og:image" content="https://besagoods.com/images/og-besa-tea.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://besagoods.com/images/og-besa-tea.jpg">
@@ -84,290 +84,53 @@
 <link rel="stylesheet" href="/assets/besa.css">
 <script src="/assets/besa.js" defer></script>
 <style>
-/* ── HERO ── */
-.hero {
-  max-width:1200px; margin:0 auto; padding:3.5rem 1.5rem 3rem;
-  display:grid; grid-template-columns:1.05fr 1fr; gap:3rem; align-items:center;
-}
-.pre-badge {
-  display:inline-flex; align-items:center; gap:8px;
-  background:rgba(196,154,60,0.12); border:1px solid rgba(196,154,60,0.35);
-  border-radius:999px; padding:5px 14px; margin-bottom:1.25rem;
-  font-size:0.65rem; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--earth);
-}
-.pre-dot { width:6px; height:6px; border-radius:50%; background:var(--gold); }
-.hero-eyebrow { font-size:0.72rem; font-weight:500; letter-spacing:0.2em; text-transform:uppercase; color:var(--moss); margin-bottom:0.75rem; }
-.hero-title { font-size:3.6rem; font-weight:800; line-height:1.02; color:var(--forest); letter-spacing:-0.03em; margin-bottom:0.6rem; }
-.hero-title em { font-style:italic; font-weight:300; color:var(--bark); }
-.hero-subtitle { font-size:1.05rem; font-style:italic; color:var(--earth); margin-bottom:1.25rem; }
-.hero-desc { font-size:0.9rem; color:var(--muted); line-height:1.85; max-width:480px; margin-bottom:1.75rem; }
-.hero-actions { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:0.75rem; }
-.hero-note { font-size:0.74rem; color:var(--light); margin-bottom:2rem; }
-.hero-meta { display:flex; flex-wrap:wrap; gap:1.25rem 2rem; padding-top:1.25rem; border-top:1px solid var(--border); }
-.meta-val { font-size:1.1rem; font-weight:700; color:var(--forest); }
-.meta-label { font-size:0.65rem; color:var(--light); letter-spacing:0.08em; text-transform:uppercase; }
-.hero-media { border-radius:14px; overflow:hidden; aspect-ratio:4/3; box-shadow:0 20px 60px rgba(45,74,30,0.12); }
-.hero-media img { width:100%; height:100%; object-fit:cover; object-position:center; }
-
-/* ── TRUST BAR ── */
-.trust { background:var(--forest); color:#fff; }
-.trust ul {
-  max-width:1200px; margin:0 auto; padding:1rem 1.5rem; list-style:none;
-  display:grid; grid-template-columns:repeat(4,1fr); gap:1rem;
-}
-.trust li { display:flex; align-items:flex-start; gap:10px; font-size:0.76rem; line-height:1.45; color:rgba(255,255,255,0.85); }
-.trust svg { flex-shrink:0; margin-top:1px; }
-.trust strong { display:block; font-weight:600; color:#fff; }
-
-/* ── SECTIONS ── */
-.section { padding:4.5rem 1.5rem; position:relative; }
-.section-inner { max-width:1200px; margin:0 auto; }
-.section-eyebrow { font-size:0.65rem; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--moss); margin-bottom:0.5rem; text-align:center; }
-.section-title { font-size:2rem; font-weight:700; color:var(--forest); text-align:center; margin-bottom:0.5rem; letter-spacing:-0.02em; line-height:1.15; }
-.section-title em { font-style:italic; font-weight:300; color:var(--bark); }
-.section-sub { font-size:0.88rem; color:var(--muted); text-align:center; margin:0 auto 2.25rem; max-width:560px; line-height:1.8; }
-
-/* ── SHOP ── */
-.shop { background:var(--cream); }
-.filters { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-bottom:0.75rem; }
-.filter-btn {
-  font-family:inherit; font-size:0.72rem; font-weight:500; letter-spacing:0.06em;
-  padding:9px 18px; min-height:40px; border-radius:999px; cursor:pointer;
-  background:#fff; color:var(--muted); border:1px solid var(--border2); transition:all 0.2s;
-}
-.filter-btn:hover { border-color:var(--forest); color:var(--forest); }
-.filter-btn[aria-pressed="true"] { background:var(--forest); border-color:var(--forest); color:#fff; }
-.filter-count { text-align:center; font-size:0.72rem; color:var(--light); margin-bottom:1.75rem; }
-
-.product-media.tea-2-bg { background:linear-gradient(145deg,#E8F0DE,#D8EAC8,#E0ECD4); display:flex; align-items:center; justify-content:center; }
-.product-own { border-color:var(--border2); }
-
-/* ── HOW IT WORKS ── */
-.how { background:var(--parchment); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
-.steps-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem; list-style:none; }
-.step-card { background:#fff; border:1px solid var(--border); border-radius:16px; padding:1.5rem 1.3rem; position:relative; overflow:hidden; }
-.step-card::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg,var(--forest),var(--sage)); }
-.step-num { width:36px; height:36px; border-radius:8px; background:rgba(45,74,30,0.08); display:flex; align-items:center; justify-content:center; font-size:0.78rem; font-weight:700; color:var(--forest); margin-bottom:0.9rem; }
-.step-title { font-size:0.95rem; font-weight:600; color:var(--forest); margin-bottom:0.4rem; }
-.step-desc { font-size:0.8rem; color:var(--muted); line-height:1.7; }
-
-/* ── TEAS ── */
-.teas-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
-.tea-card { background:#fff; border:1.5px solid var(--border); border-radius:20px; overflow:hidden; position:relative; }
-.tea-illustration { height:240px; display:flex; align-items:center; justify-content:center; }
-.tea-1-bg { background:linear-gradient(145deg,#F5EDD8,#EDE0C4,#F0E5CA); }
-.tea-2-bg { background:linear-gradient(145deg,#E8F0DE,#D8EAC8,#E0ECD4); }
-.tea-body { padding:1.5rem; }
-.status-badge { display:inline-flex; align-items:center; gap:6px; border-radius:999px; padding:3px 12px; margin-bottom:8px; font-size:0.62rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; }
-.status-order { background:rgba(196,154,60,0.12); border:1px solid rgba(196,154,60,0.4); color:var(--earth); }
-.status-soon { background:rgba(30,26,20,0.06); border:1px solid rgba(30,26,20,0.2); color:var(--charcoal); }
-.tea-origin { font-size:0.62rem; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--earth); margin-bottom:4px; }
-.tea-name { font-size:1.2rem; font-weight:700; color:var(--forest); margin-bottom:4px; }
-.tea-name-sub { font-size:0.88rem; font-style:italic; color:var(--earth); margin-bottom:8px; }
-.tea-desc { font-size:0.8rem; color:var(--muted); line-height:1.7; margin-bottom:1rem; }
-.taste-chips { display:flex; flex-wrap:wrap; gap:5px; }
-.chip { font-size:0.62rem; font-weight:500; padding:3px 9px; border-radius:999px; background:var(--parchment); border:1px solid var(--border); color:var(--muted); }
-
-/* ── ORIGIN ── */
-.banner { position:relative; height:420px; overflow:hidden; }
-.banner img { width:100%; height:100%; object-fit:cover; object-position:center 60%; }
-.banner-caption { position:absolute; inset:0; display:flex; align-items:flex-end; padding:2.5rem 1.5rem; background:linear-gradient(to bottom,rgba(12,10,6,0.05) 0%,rgba(12,10,6,0.6) 100%); }
-.banner-caption p { font-size:0.65rem; font-weight:600; letter-spacing:0.25em; text-transform:uppercase; color:rgba(255,255,255,0.75); margin-bottom:0.4rem; }
-.banner-caption h2 { font-size:clamp(1.5rem,4vw,2.5rem); font-weight:800; color:#fff; letter-spacing:-0.02em; line-height:1.1; }
-.origin { background:var(--forest); }
-.origin-grid { display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center; }
-.origin .section-eyebrow, .origin .section-title, .origin .section-sub { text-align:left; }
-.origin .section-eyebrow { color:var(--sage); }
-.origin .section-title { color:#fff; font-size:1.8rem; }
-.origin .section-sub { color:rgba(255,255,255,0.7); max-width:none; margin:0 0 2rem; }
-.origin-facts { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
-.fact-item { background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:12px; padding:1rem; }
-.fact-val { font-size:1.4rem; font-weight:700; color:var(--gold2); margin-bottom:2px; }
-.fact-label { font-size:0.68rem; color:rgba(255,255,255,0.6); letter-spacing:0.08em; text-transform:uppercase; }
-.origin-visual { border-radius:8px; overflow:hidden; aspect-ratio:3/2; }
-.origin-visual img { width:100%; height:100%; object-fit:cover; }
-
-/* ── REQUEST ── */
-.request { background:var(--parchment); border-top:1px solid var(--border); }
-.request-grid { display:grid; grid-template-columns:0.9fr 1.1fr; gap:2.5rem; align-items:start; }
-.request-info .section-eyebrow, .request-info .section-title { text-align:left; }
-.request-info .section-sub { text-align:left; margin:0 0 1.5rem; }
-.promise { list-style:none; display:flex; flex-direction:column; gap:12px; margin-bottom:1.5rem; }
-.promise li { display:flex; gap:12px; align-items:flex-start; font-size:0.84rem; color:var(--ink); line-height:1.6; background:#fff; border:1px solid var(--border); border-radius:12px; padding:0.85rem 1rem; }
-.promise-num { flex-shrink:0; width:26px; height:26px; border-radius:50%; background:var(--forest); color:#fff; font-size:0.72rem; font-weight:600; display:flex; align-items:center; justify-content:center; }
-.promise strong { font-weight:600; color:var(--forest); }
-.request-product { display:flex; gap:14px; align-items:center; background:#fff; border:1px solid var(--border); border-radius:12px; padding:0.75rem; }
-.request-product img { width:72px; height:72px; object-fit:cover; border-radius:8px; }
-.request-product p { font-size:0.8rem; color:var(--muted); line-height:1.5; }
-.request-product b { display:block; font-size:0.92rem; color:var(--forest); font-weight:600; }
-
-.form-card { background:#fff; border:1px solid var(--border2); border-radius:18px; padding:1.75rem; box-shadow:0 10px 40px rgba(45,74,30,0.08); }
-.form-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-.field { display:flex; flex-direction:column; gap:6px; }
-.field-full { grid-column:1 / -1; }
-.field label, .field .label { font-size:0.74rem; font-weight:500; color:var(--ink); }
-.field .opt { font-weight:400; color:var(--light); }
-.field input, .field select, .field textarea {
-  font-family:inherit; font-size:0.9rem; color:var(--ink); background:var(--cream);
-  border:1px solid var(--border2); border-radius:10px; padding:11px 13px; min-height:46px; width:100%;
-}
-.field textarea { resize:vertical; min-height:92px; }
-.field input:focus, .field select:focus, .field textarea:focus { outline:none; border-color:var(--forest); box-shadow:0 0 0 3px rgba(45,74,30,0.12); }
-.consent { display:flex; gap:10px; align-items:flex-start; font-size:0.78rem; color:var(--muted); line-height:1.6; }
-.consent input { width:20px; height:20px; margin-top:2px; flex-shrink:0; accent-color:var(--forest); }
-.consent a { color:var(--forest); }
-.form-submit { width:100%; padding:15px 22px; font-size:0.78rem; margin-top:4px; }
-.form-foot { font-size:0.72rem; color:var(--light); text-align:center; margin-top:10px; }
-.form-error { display:none; margin-top:12px; padding:10px 14px; border-radius:10px; background:#FDECEC; color:#9B1C1C; font-size:0.8rem; }
-.form-error a { color:inherit; font-weight:600; }
-.hp { position:absolute; left:-5000px; }
-
-/* ── ABOUT / RETURNS / CONTACT ── */
-.about { background:var(--cream); }
-.about-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:3rem; }
-.about-grid h2 { font-size:0.62rem; font-weight:600; letter-spacing:0.22em; text-transform:uppercase; color:var(--moss); margin-bottom:0.8rem; }
-.about-grid h3 { font-size:1.2rem; font-weight:700; color:var(--forest); margin-bottom:1rem; line-height:1.2; }
-.about-grid p { font-size:0.84rem; color:var(--muted); line-height:1.85; }
-.ship-list { list-style:none; font-size:0.84rem; color:var(--muted); line-height:1.6; display:flex; flex-direction:column; gap:8px; }
-.ship-list li { display:flex; gap:8px; }
-.ship-list li::before { content:'→'; color:var(--forest); font-weight:600; }
-#contact-form { display:flex; flex-direction:column; gap:10px; }
+/* Home page only. Everything shared lives in /assets/besa.css. */
+.tea-hero .big { --fit:18.6; }
+html[lang="sq"] .tea-hero .big { --fit:25; }
+.teas { display:grid; gap:1.5rem; margin-top:2.25rem; }
+.tea { background:#fff; border:1px solid var(--border); border-radius:6px; overflow:hidden; display:flex; flex-direction:column; }
+.tea-art { display:flex; align-items:center; justify-content:center; height:220px; background:linear-gradient(160deg,#F7EDD3,#EBDCBC); }
+.tea.soon .tea-art { background:var(--parchment); }
+.tea-in { padding:clamp(1.25rem,3vw,2rem); display:flex; flex-direction:column; flex:1; }
+.tea-state { align-self:flex-start; font-size:0.78rem; font-weight:500; padding:4px 12px; border-radius:4px; background:var(--kilim); color:var(--cream); margin-bottom:0.9rem; }
+.tea.soon .tea-state { background:var(--charcoal); }
+.tea-in .kind { font-family:var(--serif); font-style:italic; font-weight:600; font-size:1.15rem; color:var(--earth); }
+.tea-in .where, .tea-in .taste { font-size:0.86rem; color:var(--muted); }
+.tea-in .txt { margin:0.8rem 0; font-size:0.94rem; line-height:1.7; }
+.tea-in .foot { margin-top:auto; padding-top:1.1rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.9rem; }
+.facts { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem 2rem; list-style:none; margin-top:2rem; }
+.facts li { font-size:0.86rem; color:rgba(250,247,242,0.88); border-top:1px solid rgba(221,185,78,0.45); padding-top:0.7rem; }
+.facts b { display:block; font-family:var(--serif); font-weight:700; font-size:1.9rem; line-height:1.1; color:var(--gold2); }
+.req-item { display:grid; grid-template-columns:84px 1fr; gap:1rem; align-items:center; margin-top:1.75rem; max-width:46ch; }
+.req-item img { width:84px; height:105px; object-fit:cover; border-radius:var(--arch); border:2px solid var(--gold2); }
+.req-item p { font-size:0.9rem; line-height:1.55; color:rgba(250,247,242,0.9); }
+.req-item b { display:block; font-family:var(--serif); font-size:1.4rem; font-weight:700; color:var(--gold2); }
+.about-grid { display:grid; gap:3rem clamp(2rem,4vw,3.5rem); }
+.about-grid .h { font-size:clamp(1.9rem,3vw,2.3rem); line-height:1.08; }
+.about-grid .sub { font-size:0.86rem; color:var(--muted); margin:0.35rem 0 1rem; }
+.about-grid > div > p:not(.sub) { font-size:0.94rem; line-height:1.8; }
+#contact-form { display:grid; gap:12px; }
 #contact-form .field input, #contact-form .field textarea { background:#fff; }
-.cf-note { font-size:0.72rem; color:var(--light); }
-.cf-note a { color:var(--forest); }
-#cf-success { display:none; margin-top:12px; font-size:0.84rem; color:var(--forest); font-weight:500; }
-#cf-error { display:none; margin-top:12px; font-size:0.82rem; color:#B42318; }
-#cf-error a { color:var(--forest); }
-
-/* ── STICKY MOBILE CTA ── */
-.sticky-cta { display:none; }
-@media (max-width:900px) {
-  .sticky-cta {
-    position:fixed; left:0; right:0; bottom:0; z-index:90;
-    display:flex; align-items:center; justify-content:space-between; gap:12px;
-    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
-    background:rgba(250,247,242,0.97); border-top:1px solid var(--border2);
-    box-shadow:0 -6px 24px rgba(30,26,20,0.08);
-    transition:transform 0.25s;
-  }
-  .sticky-cta.is-hidden { transform:translateY(110%); }
-  .sticky-cta p { font-size:0.74rem; color:var(--muted); line-height:1.35; }
-  .sticky-cta b { display:block; color:var(--forest); font-size:0.86rem; font-weight:600; }
-  .sticky-cta .btn { padding:11px 18px; flex-shrink:0; }
-}
-
-/* ── RESPONSIVE ── */
-@media (max-width:1000px) {
-  .steps-grid { grid-template-columns:1fr 1fr; }
-  .trust ul { grid-template-columns:1fr 1fr; }
-}
-@media (max-width:900px) {
-  .hero { grid-template-columns:1fr; gap:1.75rem; padding:2rem 1rem 2.5rem; }
-  .hero-media { order:-1; aspect-ratio:16/10; }
-  .hero-title { font-size:2.5rem; }
-  .section { padding:3.25rem 1rem; }
-  .section-title { font-size:1.6rem; }
-  .teas-grid, .origin-grid, .request-grid, .about-grid { grid-template-columns:1fr; }
-  .about-grid { gap:2.5rem; }
-  .banner { height:300px; }
-  .trust ul { padding:0.9rem 1rem; }
-}
-@media (max-width:560px) {
-  .steps-grid { grid-template-columns:1fr; }
-  .form-grid { grid-template-columns:1fr; }
-  .form-card { padding:1.25rem; }
-  .trust li { font-size:0.7rem; }
-  .filter-btn { padding:8px 14px; }
-}
-
-/* ══ Heritage + crystal look (overrides the rules above) ══ */
-.pre-badge { border:1px solid transparent; background:linear-gradient(#F7EDD3,#F7EDD3) padding-box, var(--prism) border-box; }
-.pre-dot { width:7px; height:7px; border-radius:0; background:var(--teal); transform:rotate(45deg); }
-.hero-title { font-family:var(--serif); font-size:4.4rem; font-weight:700; line-height:1; letter-spacing:-0.01em; }
-.hero-title em, .section-title em { font-weight:600; color:var(--earth); }
-.hero-subtitle { font-family:var(--serif); font-size:1.3rem; font-weight:600; }
-.hero-media { aspect-ratio:auto; border-radius:0; overflow:visible; box-shadow:none; padding:12px; clip-path:var(--facet);
-  background:conic-gradient(from 200deg, var(--ice), var(--amethyst), var(--gold-pale), var(--mint), var(--ice)); }
-.hero-media img { height:auto; aspect-ratio:4/3; clip-path:var(--facet); }
-.meta-val, .fact-val { font-family:var(--serif); font-size:1.6rem; line-height:1.05; }
-.fact-label { color:rgba(255,255,255,.78); }
-.trust { position:relative; background:var(--forest) var(--folk-gold); }
-.trust::before { content:''; position:absolute; left:0; right:0; top:0; height:1px; background:var(--prism); opacity:.7; }
-.section-title { font-family:var(--serif); font-size:2.7rem; letter-spacing:-0.01em; line-height:1.05; }
-.filter-btn[aria-pressed="true"] { box-shadow:inset 0 1px 0 rgba(245,231,191,.35); }
-.how { background:var(--parchment) var(--folk); }
-.step-card::before { background:var(--prism); }
-.step-num { border-radius:0; clip-path:var(--diamond); width:40px; height:40px; background:linear-gradient(135deg, var(--ice), var(--amethyst)); font-family:var(--serif); font-size:1.15rem; }
-.step-title { font-family:var(--serif); font-size:1.3rem; font-weight:700; }
-.tea-card { border:1.5px solid transparent; background:linear-gradient(#fff,#fff) padding-box, var(--prism-soft) border-box; }
-.tea-name { font-family:var(--serif); font-size:1.6rem; }
-.tea-name-sub { font-family:var(--serif); font-size:1.08rem; font-weight:600; }
-.status-order { background:#F7EDD3; border-color:rgba(139,94,42,.35); }
-.banner-caption h2 { font-family:var(--serif); font-weight:700; font-size:clamp(1.9rem,5vw,3rem); letter-spacing:0; }
-.origin { background:var(--forest) var(--folk-gold); }
-.origin .section-title { font-size:2.4rem; }
-.origin-visual { border-radius:0; clip-path:var(--facet); }
-.request { background:var(--parchment) var(--folk); }
-.promise li { background:rgba(255,255,255,.78); }
-.promise-num { border-radius:0; clip-path:var(--diamond); width:30px; height:30px; background:linear-gradient(135deg, var(--ice), var(--amethyst));
-  color:var(--forest); font-family:var(--serif); font-size:1rem; font-weight:700; }
-.request-product { background:rgba(255,255,255,.78); }
-.form-card { border:1.5px solid transparent; border-radius:22px; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
-  background:linear-gradient(rgba(255,255,255,.9),rgba(255,255,255,.9)) padding-box, var(--prism) border-box;
-  box-shadow:0 18px 50px rgba(78,142,163,.12); }
-.field input, .field select, .field textarea { background:#fff; border-radius:12px; font-weight:300; }
-.field input:focus, .field select:focus, .field textarea:focus { border-color:var(--teal); box-shadow:0 0 0 3px rgba(43,122,112,.18); }
-.field .opt { font-weight:300; }
-.consent a, .cf-note a { color:var(--teal); }
-.about-grid h3 { font-family:var(--serif); font-size:1.6rem; line-height:1.1; }
-@media (max-width:900px) {
-  .hero-title { font-size:2.9rem; }
-  .hero-media { order:-1; padding:8px; }
-  .hero-media img { aspect-ratio:16/10; }
-  .section-title { font-size:2.15rem; }
-  .origin .section-title { font-size:2rem; }
-  .sticky-cta { background:rgba(250,247,242,.9); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-top:0; }
-  .sticky-cta::before { content:''; position:absolute; left:0; right:0; top:0; height:1px; background:var(--prism); opacity:.7; }
-  .sticky-cta b { font-family:var(--serif); font-size:1.12rem; font-weight:700; }
-}
-.jar-hero{ position:relative; color:#FAF7F2; background:radial-gradient(120% 120% at 75% 30%, #A6261F 0%, #8E1F1B 40%, #3B0B0A 100%); overflow:hidden; }
-.jar-hero::before{ content:''; position:absolute; inset:0; background:var(--folk-gold); opacity:.9; pointer-events:none; }
-.jh-in{ position:relative; max-width:1100px; margin:0 auto; padding:3rem 1.5rem; display:grid; grid-template-columns:1.2fr .8fr; gap:2.5rem; align-items:center; }
-.jh-eyebrow{ font-size:.7rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:#DDB94E; margin:0 0 .6rem; }
-.jar-hero h2{ font-family:var(--serif); font-weight:700; font-size:clamp(2.6rem,7vw,4.6rem); line-height:.98; margin:0 0 1rem; color:#FAF7F2; }
-.jar-hero h2 em{ display:block; font-style:italic; font-weight:600; color:#DDB94E; font-size:.5em; margin-top:.3em; }
-.jh-lead{ max-width:480px; line-height:1.8; color:rgba(250,247,242,.9); margin:0 0 1.2rem; }
-.jh-facts{ list-style:none; padding:0; margin:0 0 1.4rem; display:flex; flex-wrap:wrap; gap:1rem 1.8rem; }
-.jh-facts li{ font-size:.74rem; letter-spacing:.06em; color:rgba(250,247,242,.85); }
-.jh-facts b{ display:block; font-family:var(--serif); font-size:1.35rem; letter-spacing:0; color:#DDB94E; }
-.jh-actions{ display:flex; flex-wrap:wrap; gap:10px; }
-.jh-buy{ background:#FAF7F2; color:#8E1F1B; font-weight:600; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; padding:.95rem 1.8rem; border-radius:999px; text-decoration:none; }
-.jh-more{ border:1.5px solid #DDB94E; color:#FAF7F2; font-weight:500; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; padding:.95rem 1.6rem; border-radius:999px; text-decoration:none; }
-.jh-note{ font-size:.74rem; margin:.8rem 0 0; color:rgba(250,247,242,.8); }
-.jh-img{ width:100%; max-width:340px; height:auto; aspect-ratio:4/5; object-fit:cover; justify-self:center; border-radius:999px 999px 28px 28px; border:3px solid #DDB94E; box-shadow:0 30px 70px rgba(0,0,0,.5), 0 0 0 10px rgba(221,185,78,.14); }
-@media(max-width:800px){ .jh-in{ grid-template-columns:1fr; padding:2rem 1.25rem 2.5rem; } .jh-img{ order:-1; max-width:240px; } }
+#cf-success, #cf-error { display:none; margin-top:12px; font-weight:500; color:var(--kilim); }
+@media (min-width:768px) { .teas { grid-template-columns:1fr 1fr; } }
+@media (min-width:961px) { .about-grid { grid-template-columns:repeat(3,1fr); } }
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main"><span class="sq">Kalo te përmbajtja</span></a>
 
-<!-- ── HEADER ── -->
 <header class="site-header">
   <div class="header-row">
-    <a href="./" class="nav-logo" aria-label="Besa Goods">
-      <span class="logo-eagle" aria-hidden="true">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2L13 7H17L14 10.5L15.5 15L10 12L4.5 15L6 10.5L3 7H7L10 2Z" fill="white" opacity="0.9"/></svg>
-      </span>
-      <span class="logo-name">Besa <span>&amp;</span> Goods</span>
-    </a>
-    <nav class="header-nav" aria-label="Main">
+    <a href="./" class="nav-logo" aria-label="Besa Goods">Besa <span>&amp;</span> Goods</a>
+    <nav class="header-nav" aria-label="Menyja">
       <ul class="nav-links">
-        <li><a href="#shop"><span class="sq">Dyqani</span></a></li>
-        <li><a href="#gifts" class="nav-gifts"><svg class="folk-star" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 6.3L21 4.6l-2.7 6.4L24 12l-5.7 1 2.7 6.4-6.4-2.7L12 23l-2.6-6.3L3 19.4l2.7-6.4L0 12l5.7-1L3 4.6l6.4 2.7Z" fill="currentColor"/></svg><span class="sq">Ide dhuratash</span></a></li>
-        <li><a href="#teas"><span class="sq">Çaji Ynë</span></a></li>
-        <li><a href="#how"><span class="sq">Si funksionon</span></a></li>
-        <li><a href="essentials.html"><span class="sq">Aksesorë</span></a></li>
-        <li><a href="#contact"><span class="sq">Kontakt</span></a></li>
+        
+        <li><a href="./#teas"><span class="sq">Çaji Ynë</span></a></li>
+        
+        
+        <li><a href="./#how"><span class="sq">Si funksionon</span></a></li>
+        <li><a href="./#about"><span class="sq">Rreth nesh</span></a></li>
+        <li><a href="./#contact"><span class="sq">Kontakt</span></a></li>
       </ul>
     </nav>
     <div class="header-actions">
@@ -376,382 +139,95 @@
         <a class="lang-btn" href="/sq/" hreflang="sq" lang="sq" aria-current="page">SQ</a>
         <a class="lang-btn" href="/de/" hreflang="de" lang="de">DE</a>
       </div>
-      <a href="#request" class="btn btn-primary header-cta"><span class="sq">Kërko çaj</span></a>
+      <a href="./#request" class="btn btn-gold header-cta"><span class="sq">Kërko çaj</span></a>
     </div>
   </div>
 </header>
 
 <main id="main">
 
-<!-- ── HERO ── -->
+<!-- ── HERO, German: the jar set (Germany only, Stripe Payment Link) ── -->
 
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-text">
-    <p class="pre-badge"><span class="pre-dot" aria-hidden="true"></span>
-      
-      <span class="sq">Sipas porosisë · Kërko tani, paguaj më vonë</span>
-      
-    </p>
-    <p class="hero-eyebrow">
-      
-      <span class="sq">Mbledhur në mal · Alpet Shqiptare · 50 g · €12.90</span>
-      
-    </p>
-    <h1 class="hero-title" id="hero-title">
-      
-      <span class="sq">Çaj Mali<br>nga <em>Shqipëria</em></span>
-      
-    </h1>
-    <p class="hero-subtitle">
-      
-      <span class="sq">Çaj Mali — mbledhur me dorë mbi 1,200m</span>
-      
-    </p>
-    <p class="hero-desc">
-      
-      <span class="sq">Çaj i egër mali nga Alpet Shqiptare, i tharë natyrshëm dhe pa kafeinë. Na dërgoni një kërkesë pa pagesë. Ne e sigurojmë çajin, ju konfirmojmë çmimin dhe transportin me email, dhe ju paguani vetëm pasi porosia të jetë konfirmuar.</span>
-      
-    </p>
-    <div class="hero-actions">
-      <a href="#request" class="btn btn-primary"><span class="sq">Kërko këtë çaj</span></a>
-      <a href="#shop" class="btn btn-outline"><span class="sq">Shiko dyqanin</span></a>
+
+<!-- ── HERO, English and Albanian: the tea, request first ── -->
+<section class="not-de hero tea-hero" aria-labelledby="hero-title">
+  <div class="hero-in">
+    <div class="hero-head">
+      <h1 class="big" id="hero-title"><span class="sq">Çaj<br>Mali<em>nga Shqipëria</em></span></h1>
     </div>
-    <p class="hero-note">
-      
-      <span class="sq">Pa pagesë tani · Çmimi dhe transporti konfirmohen para pagesës</span>
-      
-    </p>
-    <div class="hero-meta">
-      <div><div class="meta-val">1,200m+</div><div class="meta-label"><span class="sq">Lartësia</span></div></div>
-      <div><div class="meta-val">100%</div><div class="meta-label"><span class="sq">Natyral</span></div></div>
-      <div><div class="meta-val">0mg</div><div class="meta-label"><span class="sq">Kafeinë</span></div></div>
-      <div><div class="meta-val">EU</div><div class="meta-label"><span class="sq">Dërgesa</span></div></div>
+    <p class="hero-lead"><span class="sq">Çaj i egër mali nga Alpet Shqiptare, i tharë natyrshëm dhe pa kafeinë. Na dërgoni një kërkesë pa pagesë. Ne e sigurojmë çajin, ju konfirmojmë çmimin dhe transportin me email, dhe ju paguani vetëm pasi porosia të jetë konfirmuar.</span></p>
+    <img class="arch" src="/images/caj-mali-square.jpg" srcset="/images/caj-mali-square-360.jpg 360w, /images/caj-mali-square.jpg 720w" sizes="(max-width:960px) 320px, 400px" width="720" height="720" fetchpriority="high" alt="Tufë Çaj Mali e tharë pranë një filxhani me çaj mali">
+    <ul class="hero-facts row">
+      <li><b>1,200m+</b><span class="sq">Lartësia</span></li>
+      <li><b>100%</b><span class="sq">Natyral</span></li>
+      <li><b>0mg</b><span class="sq">Kafeinë</span></li>
+    </ul>
+    <div class="buy" data-sticky-hide>
+      <div class="buy-in">
+        <p class="buy-name">Çaj Mali, 50 g</p>
+        <p class="buy-sub"><span class="sq">Çmimi përfundimtar dhe transporti konfirmohen me email para pagesës.</span></p>
+        <div class="buy-row"><span><span class="sq">Sipas porosisë</span></span><span><span class="sq">Pa pagesë tani</span></span></div>
+      </div>
+      <a class="buy-go" href="#request" data-tea="Caj Mali 50 g"><span class="q">50 g</span><span><span class="sq" style="padding:0">Kërko çaj</span></span><span class="p">€12.90</span></a>
+      <p class="paynote"><span class="sq">Dërgimi i kërkesës është falas dhe pa detyrim.</span></p>
     </div>
-  </div>
-  <div class="hero-media">
-    <img src="/images/besa-tea-hero.jpg" srcset="/images/besa-tea-hero-720.jpg 720w, /images/besa-tea-hero.jpg 1280w" sizes="(max-width:900px) calc(100vw - 2rem), 560px" width="1280" height="720" fetchpriority="high" alt="Çaj mali i tharë dhe një filxhan çaj përpara një lugine të gjelbër malore në Shqipëri">
   </div>
 </section>
+<div class="zig" aria-hidden="true"></div>
 
-<!-- ── TRUST BAR ── -->
-<section class="trust" aria-label="Why Besa Goods">
-  <ul>
-    <li>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DDB94E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-11 4 6 3-4 5 9z"/></svg>
-      <span><strong><span class="sq">Origjina</span></strong>
-      <span class="sq">Mbledhur i egër në Alpet Shqiptare</span></span>
-    </li>
-    <li>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DDB94E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>
-      <span><strong><span class="sq">Pa pagesë tani</span></strong>
-      <span class="sq">Paguani vetëm pasi të konfirmojmë porosinë</span></span>
-    </li>
-    <li>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DDB94E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>
-      <span><strong><span class="sq">Transporti</span></strong>
-      <span class="sq">Kosto sipas destinacionit, konfirmohet para pagesës</span></span>
-    </li>
-    <li>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DDB94E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg>
-      <span><strong><span class="sq">Kthimet</span></strong>
-      <span class="sq">14 ditë për produkte të paçelura</span></span>
-    </li>
+<!-- ── TRUST STRIP ── -->
+<section class="strip" aria-label="Shkurtimisht">
+  
+  <ul class="not-de">
+    <li><strong><span class="sq">Origjina</span></strong><span class="sq">Mbledhur i egër në Alpet Shqiptare</span></li>
+    <li><strong><span class="sq">Pa pagesë tani</span></strong><span class="sq">Paguani vetëm pasi të konfirmojmë porosinë</span></li>
+    <li><strong><span class="sq">Transporti</span></strong><span class="sq">Kosto sipas destinacionit, konfirmohet para pagesës</span></li>
+    <li><strong><span class="sq">Kthimet</span></strong><span class="sq">14 ditë për produkte të paçelura</span></li>
   </ul>
 </section>
 
-<section class="gift-teaser" aria-label="Gift ideas"><div class="gift-teaser-inner"><svg class="folk-star" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 6.3L21 4.6l-2.7 6.4L24 12l-5.7 1 2.7 6.4-6.4-2.7L12 23l-2.6-6.3L3 19.4l2.7-6.4L0 12l5.7-1L3 4.6l6.4 2.7Z" fill="currentColor"/></svg><p><strong><span class="sq">Ide dhuratash për festat</span></strong> <span class="sq">Çaj, çajnikë dhe gjithçka për kafenë shqiptare.</span></p><a class="btn btn-sm gift-teaser-btn" href="#gifts"><span class="sq">Shiko idetë</span></a></div></section>
 
-<!-- ── SHOP ── -->
-<section class="section shop" id="shop" aria-labelledby="shop-title">
-  <div class="section-inner">
-    <p class="section-eyebrow"><span class="sq">Dyqani</span></p>
-    <h2 class="section-title" id="shop-title">
-      
-      <span class="sq">Çaj, çajnikë &amp; <em>kafe shqiptare</em></span>
-      
-    </h2>
-    <p class="section-sub">
-      
-      <span class="sq">Çaji ynë i malit, plus çajnikët dhe veglat e kafesë që rekomandojmë. Aksesorët e çajit dhe të kafesë shiten dhe dërgohen nga Amazon.</span>
-      
-    </p>
 
-    <div class="filters" role="group" aria-label="Filter products">
-      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true"><span class="sq">Të gjitha</span></button>
-      <button type="button" class="filter-btn" data-filter="tea" aria-pressed="false"><span class="sq">Çaj</span></button>
-      <button type="button" class="filter-btn" data-filter="teapots" aria-pressed="false"><span class="sq">Çajnikë</span></button>
-      <button type="button" class="filter-btn" data-filter="coffee" aria-pressed="false"><span class="sq">Kafe</span></button>
-      <button type="button" class="filter-btn" data-filter="accessories" aria-pressed="false"><span class="sq">Aksesorë</span></button>
-    </div>
-    <p class="aff-note" role="note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg>
-      
-      <span class="sq">Si partner i Amazon, fitoj nga blerjet e kualifikuara.</span>
-      
-    </p>
-    <p class="filter-count" aria-live="polite"><span id="product-count">9</span> <span class="sq">produkte</span></p>
+<!-- ── JAR SET DETAILS (German only; full page: /de/teedosen-set/) ── -->
 
-    <div class="products" id="products">
 
-      <!-- Own product: Çaj Mali -->
-      <article class="product product-own" data-cat="tea">
-        <div class="product-media">
-          <img src="/images/caj-mali-square.jpg" srcset="/images/caj-mali-square-360.jpg 360w, /images/caj-mali-square.jpg 720w" sizes="(max-width:900px) 46vw, 380px" width="720" height="720" loading="lazy" decoding="async" alt="Tufë Çaj Mali e tharë pranë një filxhani me çaj mali">
-          <span class="product-badge badge-gold"><span class="sq">Sipas porosisë</span></span>
-        </div>
-        <div class="product-body">
-          <p class="product-meta"><span class="sq">Çaj · Besa Goods</span></p>
-          <h3 class="product-name"><span class="sq">Çaj Mali — çaj mali shqiptar, 50 g</span></h3>
-          <p class="product-price"><span class="sq">€12.90</span> <span class="price-note"><span class="sq">+ transport, konfirmohet para pagesës</span></span></p>
-          <a href="#request" class="btn btn-primary btn-sm" data-tea="Caj Mali 50 g"><span class="sq">Kërko këtë çaj</span></a>
-        </div>
-      </article>
 
-      <!-- Own product: Bari i Malit (coming) -->
-      <article class="product" data-cat="tea">
-        <div class="product-media tea-2-bg">
-          <svg viewBox="0 0 260 240" width="70%" fill="none" aria-hidden="true"><path d="M130 200 L130 80" stroke="#3A5A1E" stroke-width="2" stroke-linecap="round" opacity="0.7"/><path d="M130 170 L100 148M130 148 L94 122M130 126 L102 106M130 158 L162 136M130 136 L166 110M130 114 L158 96" stroke="#3A5A1E" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/><ellipse cx="98" cy="145" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(-40 98 145)"/><ellipse cx="90" cy="119" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(-50 90 119)"/><ellipse cx="100" cy="103" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(-35 100 103)"/><ellipse cx="164" cy="133" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(42 164 133)"/><ellipse cx="168" cy="107" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(52 168 107)"/><ellipse cx="160" cy="93" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(38 160 93)"/><circle cx="130" cy="76" r="8" fill="#5A7A3E" opacity="0.7"/><circle cx="130" cy="76" r="5" fill="#8FA67A" opacity="0.8"/><circle cx="130" cy="76" r="2.5" fill="#C8DEB0"/></svg>
-          <span class="product-badge badge-dark"><span class="sq">Vjen së shpejti</span></span>
-        </div>
-        <div class="product-body">
-          <p class="product-meta"><span class="sq">Çaj · Besa Goods</span></p>
-          <h3 class="product-name"><span class="sq">Bari i Malit — përzierje bimësh alpine të egra</span></h3>
-          <p class="product-price"><span class="price-note"><span class="sq">Ende jo i disponueshëm</span></span></p>
-          <a href="#request" class="btn btn-outline btn-sm" data-tea="Bari i Malit (register interest)"><span class="sq">Shpreh interesin</span></a>
-        </div>
-      </article>
 
-      <article class="product" data-cat="teapots" data-product-id="teapot-sotya-green">
-  <div class="product-media"><img src="/images/teapot-green.jpg" srcset="/images/teapot-green-320.jpg 320w, /images/teapot-green.jpg 640w" sizes="(max-width:900px) 46vw, 380px" width="640" height="638" loading="lazy" decoding="async" alt="Çajnik hekuri i gjelbër"><span class="product-badge"><span class="sq">★ Më i Shituri</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Çajnik · Zgjedhja Jonë</span></p>
-    <h3 class="product-name"><span class="sq">Çajnik Hekuri Sotya — Gjelbër, 30oz</span></h3>
-    <a href="https://www.amazon.de/dp/B088M9R5VW?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="teapot-sotya-green" data-product="Sotya Forest Green Cast Iron — 30oz"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="teapots" data-product-id="tea-set-lumaland">
-  <div class="product-media"><img src="/images/teapot-black.jpg" srcset="/images/teapot-black-320.jpg 320w, /images/teapot-black.jpg 640w" sizes="(max-width:900px) 46vw, 380px" width="640" height="638" loading="lazy" decoding="async" alt="Set çajniku hekuri i zi me dy gota"><span class="product-badge badge-bark"><span class="sq">Ide Dhurate</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Çajnik · Set i Plotë</span></p>
-    <h3 class="product-name"><span class="sq">Set çaji prej hekuri, 8 copë, 1,4 l me ngrohës</span></h3>
-    <a href="https://www.amazon.de/dp/B0734VHJG3?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="tea-set-lumaland" data-product="Cast Iron Tea Set, 8 Pieces, 1.4 L with Warmer"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="teapots" data-product-id="teapot-tetsubin-hemp">
-  <div class="product-media"><img src="/images/teapot-hemp.jpg" srcset="/images/teapot-hemp-320.jpg 320w, /images/teapot-hemp.jpg 640w" sizes="(max-width:900px) 46vw, 380px" width="640" height="638" loading="lazy" decoding="async" alt="Çajnik tetsubin prej hekuri me dorezë kanapi duke hedhur çaj"><span class="product-badge badge-earth"><span class="sq">Çmimi Më i Mirë</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Çajnik · Zgjedhja e Amazon</span></p>
-    <h3 class="product-name"><span class="sq">Çajnik Japonez me Dorezë Kanoze — 22oz</span></h3>
-    <a href="https://www.amazon.de/dp/B01N5JTAAD?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="teapot-tetsubin-hemp" data-product="Japanese Tetsubin Hemp Handle — 22oz"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="coffee" data-product-id="cezve-stainless-fino">
-  <div class="product-media"><img src="/images/coffee-cezve.jpg" srcset="/images/coffee-cezve-320.jpg 317w, /images/coffee-cezve.jpg 634w" sizes="(max-width:900px) 46vw, 380px" width="634" height="640" loading="lazy" decoding="async" alt="Xhezve kafeje prej çeliku inox"><span class="product-badge"><span class="sq">★ Zgjedhja Jonë</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Kafe</span></p>
-    <h3 class="product-name"><span class="sq">Xhezve kafeje prej çeliku inox, 340 ml</span></h3>
-    <a href="https://www.amazon.de/dp/B004Z2OSO8?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="cezve-stainless-fino" data-product="Stainless Steel Turkish Coffee Pot (Cezve), 340 ml"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="coffee" data-product-id="grinder-oxo-brew">
-  <div class="product-media"><img src="/images/coffee-grinder.jpg" srcset="/images/coffee-grinder-320.jpg 320w, /images/coffee-grinder.jpg 640w" sizes="(max-width:900px) 46vw, 380px" width="640" height="491" loading="lazy" decoding="async" alt="Mulli kafeje elektrik me kone"><span class="product-badge badge-bark"><span class="sq">Ritual</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Kafe</span></p>
-    <h3 class="product-name"><span class="sq">Mulli kafeje OXO Brew me kone</span></h3>
-    <a href="https://www.amazon.de/dp/B0GFFVSW7K?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="grinder-oxo-brew" data-product="OXO Brew Conical Burr Coffee Grinder"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="accessories" data-product-id="espresso-cups-yhosseun">
-  <div class="product-media"><img src="/images/coffee-cups.jpg" srcset="/images/coffee-cups-320.jpg 240w, /images/coffee-cups.jpg 480w" sizes="(max-width:900px) 46vw, 380px" width="480" height="640" loading="lazy" decoding="async" alt="Filxhanë espresso me pjatëza në mbajtëse metalike"><span class="product-badge badge-bark"><span class="sq">Ide Dhurate</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Aksesorë</span></p>
-    <h3 class="product-name"><span class="sq">Set 6 filxhanësh espresso me mbajtëse</span></h3>
-    <a href="https://www.amazon.de/dp/B0DD3PNHTP?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="espresso-cups-yhosseun" data-product="Espresso Cups, Set of 6, with Stand"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="accessories" data-product-id="serving-tray-copper">
-  <div class="product-media"><img src="/images/coffee-tray.jpg" srcset="/images/coffee-tray-320.jpg 320w, /images/coffee-tray.jpg 640w" sizes="(max-width:900px) 46vw, 380px" width="640" height="640" loading="lazy" decoding="async" alt="Tabaka tradicionale prej bakri"><span class="product-badge badge-earth"><span class="sq">Çmimi Më i Mirë</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Aksesorë</span></p>
-    <h3 class="product-name"><span class="sq">Tabaka Tradicionale Bakri</span></h3>
-    <a href="https://www.amazon.de/dp/B079YTYM64?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="serving-tray-copper" data-product="Traditional Copper Serving Tray"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-    </div>
 
-    <p class="disclosure">
-      
-      <span class="sq">Butonat “Bli në Amazon” ju çojnë në Amazon; ne fitojmë një komision të vogël pa kosto shtesë për ju.</span>
-      
-    </p>
-  </div>
-</section>
 
-<!-- ── GIFT IDEAS (generated from _data/products.json; hide with settings.gift_section_enabled) ── -->
-<section class="section gifts" id="gifts" aria-labelledby="gifts-title">
-  <div class="section-inner">
-    <p class="section-eyebrow"><svg class="folk-star" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 6.3L21 4.6l-2.7 6.4L24 12l-5.7 1 2.7 6.4-6.4-2.7L12 23l-2.6-6.3L3 19.4l2.7-6.4L0 12l5.7-1L3 4.6l6.4 2.7Z" fill="currentColor"/></svg><span class="sq">Festat</span><svg class="folk-star" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 6.3L21 4.6l-2.7 6.4L24 12l-5.7 1 2.7 6.4-6.4-2.7L12 23l-2.6-6.3L3 19.4l2.7-6.4L0 12l5.7-1L3 4.6l6.4 2.7Z" fill="currentColor"/></svg></p>
-    <h2 class="section-title" id="gifts-title"><span class="sq">Ide <em>dhuratash</em></span></h2>
-    <p class="section-sub"><span class="sq">Dhurata nga tryeza shqiptare: çaji ynë i malit, çajnikë hekuri dhe gjithçka për kafenë si në Shqipëri.</span></p>
-    <p class="aff-note" role="note"><span class="sq">Si partner i Amazon, fitoj nga blerjet e kualifikuara.</span></p>
-    <div class="products gift-grid">
-<article class="product product-own" data-cat="tea" data-product-id="caj-mali-50g">
-  <div class="product-media"><img src="/images/caj-mali-square.jpg" srcset="/images/caj-mali-square-360.jpg 360w, /images/caj-mali-square.jpg 720w" sizes="(max-width:1000px) 46vw, 280px" width="720" height="720" loading="lazy" decoding="async" alt="Tufë Çaj Mali e tharë pranë një filxhani me çaj mali"><span class="product-badge badge-gold"><span class="sq">Kërko tani</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Çaj · Besa Goods</span></p>
-    <h3 class="product-name"><span class="sq">Çaj Mali — çaj mali shqiptar, 50 g</span></h3>
-    <p class="product-price"><span class="sq">€12.90</span></p>
-    <p class="gift-note"><span class="sq">Sigurohet sipas porosisë: dorëzimin e konfirmojmë pas kërkesës suaj.</span></p>
-    <a href="#request" class="btn btn-primary btn-sm" data-tea="Caj Mali 50 g"><span class="sq">Kërko tani →</span></a>
-  </div>
-</article>
-<article class="product" data-cat="teapots" data-product-id="teapot-sotya-green">
-  <div class="product-media"><img src="/images/teapot-green.jpg" srcset="/images/teapot-green-320.jpg 320w, /images/teapot-green.jpg 640w" sizes="(max-width:1000px) 46vw, 280px" width="640" height="638" loading="lazy" decoding="async" alt="Çajnik hekuri i gjelbër"><span class="product-badge"><span class="sq">★ Më i Shituri</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Çajnik · Zgjedhja Jonë</span></p>
-    <h3 class="product-name"><span class="sq">Çajnik Hekuri Sotya — Gjelbër, 30oz</span></h3>
-    <a href="https://www.amazon.de/dp/B088M9R5VW?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="teapot-sotya-green" data-product="Sotya Forest Green Cast Iron — 30oz"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="teapots" data-product-id="tea-set-lumaland">
-  <div class="product-media"><img src="/images/teapot-black.jpg" srcset="/images/teapot-black-320.jpg 320w, /images/teapot-black.jpg 640w" sizes="(max-width:1000px) 46vw, 280px" width="640" height="638" loading="lazy" decoding="async" alt="Set çajniku hekuri i zi me dy gota"><span class="product-badge badge-bark"><span class="sq">Ide Dhurate</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Çajnik · Set i Plotë</span></p>
-    <h3 class="product-name"><span class="sq">Set çaji prej hekuri, 8 copë, 1,4 l me ngrohës</span></h3>
-    <a href="https://www.amazon.de/dp/B0734VHJG3?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="tea-set-lumaland" data-product="Cast Iron Tea Set, 8 Pieces, 1.4 L with Warmer"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="teapots" data-product-id="teapot-tetsubin-hemp">
-  <div class="product-media"><img src="/images/teapot-hemp.jpg" srcset="/images/teapot-hemp-320.jpg 320w, /images/teapot-hemp.jpg 640w" sizes="(max-width:1000px) 46vw, 280px" width="640" height="638" loading="lazy" decoding="async" alt="Çajnik tetsubin prej hekuri me dorezë kanapi duke hedhur çaj"><span class="product-badge badge-earth"><span class="sq">Çmimi Më i Mirë</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Çajnik · Zgjedhja e Amazon</span></p>
-    <h3 class="product-name"><span class="sq">Çajnik Japonez me Dorezë Kanoze — 22oz</span></h3>
-    <a href="https://www.amazon.de/dp/B01N5JTAAD?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="teapot-tetsubin-hemp" data-product="Japanese Tetsubin Hemp Handle — 22oz"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="coffee" data-product-id="cezve-stainless-fino">
-  <div class="product-media"><img src="/images/coffee-cezve.jpg" srcset="/images/coffee-cezve-320.jpg 317w, /images/coffee-cezve.jpg 634w" sizes="(max-width:1000px) 46vw, 280px" width="634" height="640" loading="lazy" decoding="async" alt="Xhezve kafeje prej çeliku inox"><span class="product-badge"><span class="sq">★ Zgjedhja Jonë</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Kafe</span></p>
-    <h3 class="product-name"><span class="sq">Xhezve kafeje prej çeliku inox, 340 ml</span></h3>
-    <a href="https://www.amazon.de/dp/B004Z2OSO8?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="cezve-stainless-fino" data-product="Stainless Steel Turkish Coffee Pot (Cezve), 340 ml"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="coffee" data-product-id="grinder-oxo-brew">
-  <div class="product-media"><img src="/images/coffee-grinder.jpg" srcset="/images/coffee-grinder-320.jpg 320w, /images/coffee-grinder.jpg 640w" sizes="(max-width:1000px) 46vw, 280px" width="640" height="491" loading="lazy" decoding="async" alt="Mulli kafeje elektrik me kone"><span class="product-badge badge-bark"><span class="sq">Ritual</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Kafe</span></p>
-    <h3 class="product-name"><span class="sq">Mulli kafeje OXO Brew me kone</span></h3>
-    <a href="https://www.amazon.de/dp/B0GFFVSW7K?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="grinder-oxo-brew" data-product="OXO Brew Conical Burr Coffee Grinder"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="accessories" data-product-id="espresso-cups-yhosseun">
-  <div class="product-media"><img src="/images/coffee-cups.jpg" srcset="/images/coffee-cups-320.jpg 240w, /images/coffee-cups.jpg 480w" sizes="(max-width:1000px) 46vw, 280px" width="480" height="640" loading="lazy" decoding="async" alt="Filxhanë espresso me pjatëza në mbajtëse metalike"><span class="product-badge badge-bark"><span class="sq">Ide Dhurate</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Aksesorë</span></p>
-    <h3 class="product-name"><span class="sq">Set 6 filxhanësh espresso me mbajtëse</span></h3>
-    <a href="https://www.amazon.de/dp/B0DD3PNHTP?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="espresso-cups-yhosseun" data-product="Espresso Cups, Set of 6, with Stand"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-<article class="product" data-cat="accessories" data-product-id="serving-tray-copper">
-  <div class="product-media"><img src="/images/coffee-tray.jpg" srcset="/images/coffee-tray-320.jpg 320w, /images/coffee-tray.jpg 640w" sizes="(max-width:1000px) 46vw, 280px" width="640" height="640" loading="lazy" decoding="async" alt="Tabaka tradicionale prej bakri"><span class="product-badge badge-earth"><span class="sq">Çmimi Më i Mirë</span></span></div>
-  <div class="product-body">
-    <p class="product-meta"><span class="sq">Aksesorë</span></p>
-    <h3 class="product-name"><span class="sq">Tabaka Tradicionale Bakri</span></h3>
-    <a href="https://www.amazon.de/dp/B079YTYM64?tag=besagoods21-21" target="_blank" rel="sponsored nofollow noopener" class="btn btn-amazon btn-sm" data-product-id="serving-tray-copper" data-product="Traditional Copper Serving Tray"><span class="sq">Bli në Amazon →</span><span class="visually-hidden"><span class="sq"> (hapet në skedë të re)</span></span></a>
-  </div>
-</article>
-</div>
-  </div>
-</section>
-
-<!-- ── HOW IT WORKS ── -->
-<section class="section how" id="how" aria-labelledby="how-title">
-  <div class="section-inner">
-    <p class="section-eyebrow"><span class="sq">Si funksionon</span></p>
-    <h2 class="section-title" id="how-title"><span class="sq">Si funksionon porosia</span></h2>
-    <p class="section-sub">
-      
-      <span class="sq">Çaji ynë sigurohet sipas porosisë, prandaj paguani vetëm pasi ta kemi konfirmuar porosinë tuaj.</span>
-      
-    </p>
-    <ol class="steps-grid">
-      <li class="step-card">
-        <div class="step-num" aria-hidden="true">01</div>
-        <h3 class="step-title"><span class="sq">Dërgoni një kërkesë</span></h3>
-        <p class="step-desc"><span class="sq">Zgjidhni çajin dhe sasinë dhe dërgoni formularin. Pa pagesë, pa të dhëna karte.</span></p>
-      </li>
-      <li class="step-card">
-        <div class="step-num" aria-hidden="true">02</div>
-        <h3 class="step-title"><span class="sq">Ne konfirmojmë porosinë</span></h3>
-        <p class="step-desc"><span class="sq">E sigurojmë çajin nga Shqipëria dhe ju dërgojmë me email çmimin dhe koston e transportit për destinacionin tuaj.</span></p>
-      </li>
-      <li class="step-card">
-        <div class="step-num" aria-hidden="true">03</div>
-        <h3 class="step-title"><span class="sq">Paguani në mënyrë të sigurt</span></h3>
-        <p class="step-desc"><span class="sq">Jeni dakord me ofertën? Paguani përmes lidhjes së sigurt të pagesës që ju dërgojmë. Me këtë blerja përfundon.</span></p>
-      </li>
-      <li class="step-card">
-        <div class="step-num" aria-hidden="true">04</div>
-        <h3 class="step-title"><span class="sq">Dorëzim te dera juaj</span></h3>
-        <p class="step-desc"><span class="sq">Dorëzimi zgjat deri në 5 ditë pas pagesës. Ju dërgojmë me email gjurmimin dhe detajet e mbërritjes.</span></p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ── TWO TEAS ── -->
-<section class="section" id="teas" aria-labelledby="teas-title">
-  <div class="section-inner">
-    <p class="section-eyebrow"><span class="sq">Koleksioni ynë</span></p>
-    <h2 class="section-title" id="teas-title"><span class="sq">Dy varietete. Një origjinë.</span></h2>
-    <p class="section-sub">
-      
-      <span class="sq">Çaj Mali mund të kërkohet tani. Bari i Malit vjen së shpejti.</span>
-      
-    </p>
-    <div class="teas-grid">
-      <article class="tea-card">
-        <div class="tea-illustration tea-1-bg" aria-hidden="true">
-          <svg viewBox="0 0 260 240" width="260" height="240" fill="none"><path d="M80 160 L88 195 L172 195 L180 160 Z" fill="#C4935A" opacity="0.3"/><ellipse cx="130" cy="160" rx="50" ry="12" fill="#C4935A" opacity="0.25"/><ellipse cx="130" cy="159" rx="47" ry="10" fill="#8B5E2A" opacity="0.2"/><ellipse cx="115" cy="156" rx="14" ry="6" fill="#4A6A2E" opacity="0.5" transform="rotate(-15 115 156)"/><ellipse cx="145" cy="158" rx="12" ry="5" fill="#3A5A1E" opacity="0.45" transform="rotate(10 145 158)"/><ellipse cx="130" cy="196" rx="60" ry="9" fill="#8B5E2A" opacity="0.15"/><path d="M110 155 Q107 140 112 128 Q117 116 113 104" stroke="#C4935A" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/><path d="M130 152 Q127 136 132 123 Q137 110 133 98" stroke="#C4935A" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/><path d="M150 155 Q147 139 152 127 Q157 115 153 103" stroke="#C4935A" stroke-width="1.5" stroke-linecap="round" opacity="0.3"/><path d="M130 96 L130 50" stroke="#4A6A2E" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/><ellipse cx="118" cy="72" rx="12" ry="5.5" fill="#4A6A2E" opacity="0.5" transform="rotate(-30 118 72)"/><ellipse cx="142" cy="68" rx="12" ry="5.5" fill="#5A7A3E" opacity="0.5" transform="rotate(25 142 68)"/><ellipse cx="114" cy="56" rx="10" ry="5" fill="#3A5A1E" opacity="0.45" transform="rotate(-40 114 56)"/><ellipse cx="146" cy="54" rx="10" ry="5" fill="#4A6A2E" opacity="0.45" transform="rotate(35 146 54)"/><circle cx="130" cy="47" r="6" fill="#C49A3C" opacity="0.8"/><circle cx="130" cy="47" r="3" fill="#DDB94E" opacity="0.9"/></svg>
-        </div>
-        <div class="tea-body">
-          <p class="status-badge status-order"><span class="sq">Sipas porosisë — kërkojeni tani</span></p>
-          <p class="tea-origin"><span class="sq">Alpet Veriore · 1,200m+</span></p>
-          <h3 class="tea-name">Çaj Mali</h3>
-          <p class="tea-name-sub"><span class="sq">Çaj klasik malor shqiptar</span></p>
-          <p class="tea-desc">
-            
-            <span class="sq">Bima ikonike e egër e malësive shqiptare. E ngrohtë, tokësore, natyrshëm e ëmbël me përfundim lulesh. E gatuar në shtëpitë shqiptare prej shekujsh. Natyrshëm pa kafeinë.</span>
-            
-          </p>
-          <div class="taste-chips">
-            <span class="chip"><span class="sq">Ngrohtësi tokësore</span></span>
-            <span class="chip"><span class="sq">Lulejore</span></span>
-            <span class="chip"><span class="sq">Nota mjalti</span></span>
-            <span class="chip"><span class="sq">Pa kafeinë</span></span>
+<!-- ── TEAS ── -->
+<section class="sec" id="teas" aria-labelledby="teas-title">
+  <div class="wrap">
+    <h2 class="h" id="teas-title"><span class="sq">Dy varietete. <em>Një origjinë.</em></span></h2>
+    <p class="intro"><span class="sq">Çaj Mali mund të kërkohet tani. Bari i Malit vjen së shpejti.</span></p>
+    <div class="teas">
+      <article class="tea">
+        <div class="tea-art" aria-hidden="true"><svg viewBox="0 0 260 240" width="260" height="240" fill="none"><path d="M80 160 L88 195 L172 195 L180 160 Z" fill="#C4935A" opacity="0.3"/><ellipse cx="130" cy="160" rx="50" ry="12" fill="#C4935A" opacity="0.25"/><ellipse cx="130" cy="159" rx="47" ry="10" fill="#8B5E2A" opacity="0.2"/><ellipse cx="115" cy="156" rx="14" ry="6" fill="#4A6A2E" opacity="0.5" transform="rotate(-15 115 156)"/><ellipse cx="145" cy="158" rx="12" ry="5" fill="#3A5A1E" opacity="0.45" transform="rotate(10 145 158)"/><ellipse cx="130" cy="196" rx="60" ry="9" fill="#8B5E2A" opacity="0.15"/><path d="M110 155 Q107 140 112 128 Q117 116 113 104" stroke="#C4935A" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/><path d="M130 152 Q127 136 132 123 Q137 110 133 98" stroke="#C4935A" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/><path d="M150 155 Q147 139 152 127 Q157 115 153 103" stroke="#C4935A" stroke-width="1.5" stroke-linecap="round" opacity="0.3"/><path d="M130 96 L130 50" stroke="#4A6A2E" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/><ellipse cx="118" cy="72" rx="12" ry="5.5" fill="#4A6A2E" opacity="0.5" transform="rotate(-30 118 72)"/><ellipse cx="142" cy="68" rx="12" ry="5.5" fill="#5A7A3E" opacity="0.5" transform="rotate(25 142 68)"/><ellipse cx="114" cy="56" rx="10" ry="5" fill="#3A5A1E" opacity="0.45" transform="rotate(-40 114 56)"/><ellipse cx="146" cy="54" rx="10" ry="5" fill="#4A6A2E" opacity="0.45" transform="rotate(35 146 54)"/><circle cx="130" cy="47" r="6" fill="#C49A3C" opacity="0.8"/><circle cx="130" cy="47" r="3" fill="#DDB94E" opacity="0.9"/></svg></div>
+        <div class="tea-in">
+          <p class="tea-state"><span class="sq">Sipas porosisë</span></p>
+          <h3 class="h3">Çaj Mali</h3>
+          <p class="kind"><span class="sq">Çaj klasik malor shqiptar</span></p>
+          <p class="where"><span class="sq">Alpet Veriore, 1,200m+</span></p>
+          <p class="txt"><span class="sq">Bima ikonike e egër e malësive shqiptare. E ngrohtë, tokësore, natyrshëm e ëmbël me përfundim lulesh. E gatuar në shtëpitë shqiptare prej shekujsh. Natyrshëm pa kafeinë.</span></p>
+          <p class="taste"><span class="sq">Ngrohtësi tokësore, lulejore, nota mjalti</span></p>
+          <div class="foot">
+            <p class="price"><span class="sq">€12.90</span> <small><span class="sq">50 g, plus transporti</span></small></p>
+            <a href="#request" class="btn btn-primary" data-tea="Caj Mali 50 g"><span class="sq">Kërko këtë çaj</span></a>
           </div>
         </div>
       </article>
-
-      <article class="tea-card">
-        <div class="tea-illustration tea-2-bg" aria-hidden="true">
-          <svg viewBox="0 0 260 240" width="260" height="240" fill="none"><path d="M130 200 L130 80" stroke="#3A5A1E" stroke-width="2" stroke-linecap="round" opacity="0.7"/><path d="M130 170 L100 148M130 148 L94 122M130 126 L102 106M130 104 L108 88M130 158 L162 136M130 136 L166 110M130 114 L158 96" stroke="#3A5A1E" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/><ellipse cx="98" cy="145" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(-40 98 145)"/><ellipse cx="90" cy="119" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(-50 90 119)"/><ellipse cx="100" cy="103" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(-35 100 103)"/><ellipse cx="106" cy="85" rx="10" ry="5" fill="#5A7A3E" opacity="0.5" transform="rotate(-45 106 85)"/><ellipse cx="164" cy="133" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(42 164 133)"/><ellipse cx="168" cy="107" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(52 168 107)"/><ellipse cx="160" cy="93" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(38 160 93)"/><circle cx="130" cy="76" r="8" fill="#5A7A3E" opacity="0.7"/><circle cx="130" cy="76" r="5" fill="#8FA67A" opacity="0.8"/><circle cx="130" cy="76" r="2.5" fill="#C8DEB0" opacity="0.9"/><circle cx="96" cy="143" r="4" fill="#7A9A5C" opacity="0.65"/><circle cx="166" cy="131" r="4" fill="#7A9A5C" opacity="0.65"/><line x1="80" y1="205" x2="180" y2="205" stroke="#4A6A2E" stroke-width="0.8" opacity="0.25"/></svg>
-        </div>
-        <div class="tea-body">
-          <p class="status-badge status-soon"><span class="sq">Vjen së shpejti</span></p>
-          <p class="tea-origin"><span class="sq">Bjeshkët e Namuna · 1,500m+</span></p>
-          <h3 class="tea-name">Bari i Malit</h3>
-          <p class="tea-name-sub"><span class="sq">Përzierje bimësh alpine të egra</span></p>
-          <p class="tea-desc">
-            
-            <span class="sq">Një përzierje bimësh të egra nga Bjeshkët e Namuna — një nga zonat e fundit alpine të paprekura të Evropës. I freskët, i gjelbër dhe paksa me nenexhik.</span>
-            
-          </p>
-          <div class="taste-chips">
-            <span class="chip"><span class="sq">I freskët &amp; i gjelbër</span></span>
-            <span class="chip"><span class="sq">Nenexhik</span></span>
-            <span class="chip"><span class="sq">Bimor</span></span>
-            <span class="chip"><span class="sq">Pa kafeinë</span></span>
+      <article class="tea soon">
+        <div class="tea-art" aria-hidden="true"><svg viewBox="0 0 260 240" width="260" height="240" fill="none"><path d="M130 200 L130 80" stroke="#3A5A1E" stroke-width="2" stroke-linecap="round" opacity="0.7"/><path d="M130 170 L100 148M130 148 L94 122M130 126 L102 106M130 104 L108 88M130 158 L162 136M130 136 L166 110M130 114 L158 96" stroke="#3A5A1E" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/><ellipse cx="98" cy="145" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(-40 98 145)"/><ellipse cx="90" cy="119" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(-50 90 119)"/><ellipse cx="100" cy="103" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(-35 100 103)"/><ellipse cx="106" cy="85" rx="10" ry="5" fill="#5A7A3E" opacity="0.5" transform="rotate(-45 106 85)"/><ellipse cx="164" cy="133" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(42 164 133)"/><ellipse cx="168" cy="107" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(52 168 107)"/><ellipse cx="160" cy="93" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(38 160 93)"/><circle cx="130" cy="76" r="8" fill="#5A7A3E" opacity="0.7"/><circle cx="130" cy="76" r="5" fill="#8FA67A" opacity="0.8"/><circle cx="130" cy="76" r="2.5" fill="#C8DEB0" opacity="0.9"/><circle cx="96" cy="143" r="4" fill="#7A9A5C" opacity="0.65"/><circle cx="166" cy="131" r="4" fill="#7A9A5C" opacity="0.65"/><line x1="80" y1="205" x2="180" y2="205" stroke="#4A6A2E" stroke-width="0.8" opacity="0.25"/></svg></div>
+        <div class="tea-in">
+          <p class="tea-state"><span class="sq">Vjen së shpejti</span></p>
+          <h3 class="h3">Bari i Malit</h3>
+          <p class="kind"><span class="sq">Përzierje bimësh alpine të egra</span></p>
+          <p class="where"><span class="sq">Bjeshkët e Namuna, 1,500m+</span></p>
+          <p class="txt"><span class="sq">Një përzierje bimësh të egra nga Bjeshkët e Namuna, një nga zonat e fundit alpine të paprekura të Evropës. I freskët, i gjelbër dhe paksa me nenexhik.</span></p>
+          <p class="taste"><span class="sq">I freskët dhe i gjelbër, nenexhik, bimor</span></p>
+          <div class="foot">
+            <p class="small"><span class="sq">Ende jo i disponueshëm</span></p>
+            <a href="#request" class="btn btn-outline" data-tea="Bari i Malit (register interest)"><span class="sq">Shpreh interesin</span></a>
           </div>
         </div>
       </article>
@@ -759,83 +235,48 @@
   </div>
 </section>
 
-<!-- ── ORIGIN ── -->
-<div class="banner">
-  <img src="/images/albanian-alps.jpg" srcset="/images/albanian-alps-800.jpg 800w, /images/albanian-alps.jpg 1200w" sizes="100vw" width="1200" height="800" loading="lazy" decoding="async" alt="" style="object-position:75% 30%">
-  <div class="banner-caption">
-    <div>
-      <p><span class="sq">Alpet Shqiptare · E Egër dhe e Paprekur</span></p>
-      <h2><span class="sq">Nga malet e Shqipërisë</span></h2>
-    </div>
-  </div>
-</div>
-
-<section class="section origin" id="origin" aria-labelledby="origin-title">
-  <div class="section-inner origin-grid">
-    <div>
-      <p class="section-eyebrow"><span class="sq">Shqipëria</span></p>
-      <h2 class="section-title" id="origin-title"><span class="sq">Ku rritet çaji i egër</span></h2>
-      <p class="section-sub">
-        
-        <span class="sq">Alpet Shqiptare janë ndër vargmalet më biodiverse të Evropës, kryesisht të paprekura nga industria. Çaji i malit rritet këtu prej shekujsh, mbledhur nga familjet lokale në të njëjtën mënyrë si gjithmonë. Shkojmë direkt te burimi për ta sjellë te ju.</span>
-        
-      </p>
-      <div class="origin-facts">
-        <div class="fact-item"><div class="fact-val">1,200m</div><div class="fact-label"><span class="sq">Lartësia minimale</span></div></div>
-        <div class="fact-item"><div class="fact-val">100%</div><div class="fact-label"><span class="sq">Mbledhur i egër</span></div></div>
-        <div class="fact-item"><div class="fact-val">0</div><div class="fact-label"><span class="sq">Aditivë</span></div></div>
-        <div class="fact-item"><div class="fact-val">EU</div><div class="fact-label"><span class="sq">Dërgesa nga Barcelona</span></div></div>
-      </div>
-    </div>
-    <div class="origin-visual">
-      <img src="/images/caj-mali-dried.jpg" srcset="/images/caj-mali-dried-720.jpg 720w, /images/caj-mali-dried.jpg 1200w" sizes="(max-width:900px) calc(100vw - 2rem), 560px" width="1200" height="800" loading="lazy" decoding="async" alt="Çaj Mali i mbledhur i egër duke u tharë mbi letër kraft">
-    </div>
-  </div>
-</section>
-
-<!-- ── REQUEST ── -->
-<section class="section request" id="request" aria-labelledby="request-title">
-  <div class="section-inner request-grid">
-    <div class="request-info">
-      <p class="section-eyebrow"><span class="sq">Kërkesë · Pa pagesë tani</span></p>
-      <h2 class="section-title" id="request-title"><span class="sq">Kërkoni çajin tuaj</span></h2>
-      <p class="section-sub">
-        
-        <span class="sq">Ne e sigurojmë Çaj Malin sipas porosisë. Dërgoni këtë formular dhe ne merremi me të tjerat.</span>
-        
-      </p>
-      <ol class="promise">
-        <li><span class="promise-num" aria-hidden="true">1</span><span>
+<!-- ── HOW ORDERING WORKS ── -->
+<section class="sec sec-paper" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 class="h" id="how-title"><span class="sq">Kërkoni tani, <em>paguani më vonë</em></span></h2>
+    <p class="intro"><span class="sq">Çaji ynë sigurohet sipas porosisë, prandaj paguani vetëm pasi ta kemi konfirmuar porosinë tuaj.</span></p>
+    <ol class="steps steps-row run">
+        <li><span class="n" aria-hidden="true">1</span><span>
           
           <span class="sq"><strong>Pa pagesë tani.</strong> Dërgimi i formularit është falas dhe pa detyrim.</span>
           
         </span></li>
-        <li><span class="promise-num" aria-hidden="true">2</span><span>
+        <li><span class="n" aria-hidden="true">2</span><span>
           
           <span class="sq"><strong>Ju përgjigjemi me email</strong> me çmimin dhe koston e transportit për destinacionin tuaj.</span>
           
         </span></li>
-        <li><span class="promise-num" aria-hidden="true">3</span><span>
+        <li><span class="n" aria-hidden="true">3</span><span>
           
           <span class="sq"><strong>Paguani vetëm pasi të pranoni</strong>, përmes një lidhjeje të sigurt pagese. Kjo e konfirmon blerjen.</span>
           
         </span></li>
-        <li><span class="promise-num" aria-hidden="true">4</span><span>
+        <li><span class="n" aria-hidden="true">4</span><span>
           
           <span class="sq"><strong>Dorëzimi zgjat deri në 5 ditë pas pagesës.</strong> Gjurmimi dhe detajet e mbërritjes vijnë me email.</span>
           
         </span></li>
       </ol>
-      <div class="request-product">
-        <img src="/images/caj-mali-square-360.jpg" width="72" height="72" loading="lazy" alt="">
-        <p><b>Çaj Mali · 50 g · <span class="sq">€12.90</span></b>
-          
-          <span class="sq">Çmimi përfundimtar dhe transporti konfirmohen me email para pagesës.</span>
-          </p>
+  </div>
+</section>
+
+<!-- ── REQUEST ── -->
+<section class="sec sec-red" id="request" aria-labelledby="request-title">
+  <div class="wrap two">
+    <div>
+      <h2 class="h" id="request-title"><span class="sq">Kërkoni <em>çajin tuaj</em></span></h2>
+      <p class="intro"><span class="sq">Ne e sigurojmë Çaj Malin sipas porosisë. Dërgoni këtë formular dhe ne merremi me të tjerat.</span></p>
+      <div class="req-item">
+        <img src="/images/caj-mali-square-360.jpg" width="360" height="360" loading="lazy" decoding="async" alt="">
+        <p><b>Çaj Mali, 50 g, <span class="sq">€12.90</span></b><span class="sq">Çmimi përfundimtar dhe transporti konfirmohen me email para pagesës.</span></p>
       </div>
     </div>
-
-    <div class="form-card">
+    <div class="form-card" data-sticky-hide>
       <!-- Requests go to Formspree, which emails them to the shop. Swap the form ID
            in action="" for a dedicated "Tea requests" form when you create one. -->
       <form id="request-form" action="https://formspree.io/f/xpwzgjgv" method="POST" novalidate>
@@ -927,13 +368,29 @@
     </div>
   </div>
 </section>
+<div class="zig" aria-hidden="true"></div>
+
+<!-- ── ORIGIN ── -->
+<section class="sec" id="origin" aria-labelledby="origin-title">
+  <div class="wrap two">
+    <img class="photo" src="/images/albanian-peaks.jpg" width="752" height="500" loading="lazy" decoding="async" alt="Maja shkëmbore dhe shpate të gjelbra në Alpet Shqiptare">
+    <div>
+      <h2 class="h" id="origin-title"><span class="sq">Ku rritet <em>çaji i egër</em></span></h2>
+      <p class="intro">
+        
+        <span class="sq">Alpet Shqiptare janë ndër vargmalet më biodiverse të Evropës, kryesisht të paprekura nga industria. Çaji i malit rritet këtu prej shekujsh, mbledhur nga familjet lokale në të njëjtën mënyrë si gjithmonë. Shkojmë direkt te burimi për ta sjellë te ju.</span>
+        
+      </p>
+    </div>
+  </div>
+</section>
 
 <!-- ── ABOUT + RETURNS + CONTACT ── -->
-<section class="section about" id="about" aria-label="About, shipping and contact">
-  <div class="section-inner about-grid">
+<section class="sec sec-paper" id="about" aria-label="About, shipping and contact">
+  <div class="wrap about-grid">
     <div>
-      <h2><span class="sq">Rreth Nesh</span></h2>
-      <h3><span class="sq">Rrënjët në Shqipëri.<br>Bazuar në Barcelonë.</span></h3>
+      <h2 class="h"><span class="sq">Rrënjët në Shqipëri.<br>Bazuar në Barcelonë.</span></h2>
+      <p class="sub"><span class="sq">Rreth Nesh</span></p>
       <p>
         
         <span class="sq">Besa Goods u themelua me një besim të thjeshtë: gjërat më të mira vijnë nga mali, të pandryshuara. Ne marrim çaj mali shqiptar direkt nga familjet lokale që e kanë mbledhur mbi 1,200 metra për breza. Pa ndërmjetës, pa aditivë, pa kompromise.</span>
@@ -942,21 +399,21 @@
     </div>
 
     <div id="shipping">
-      <h2><span class="sq">Dërgesa &amp; Kthimet</span></h2>
-      <h3><span class="sq">E thjeshtë &amp; e drejtë.</span></h3>
-      <ul class="ship-list">
+      <h2 class="h"><span class="sq">E thjeshtë &amp; e drejtë.</span></h2>
+      <p class="sub"><span class="sq">Dërgesa &amp; Kthimet</span></p>
+      <ul class="dots">
         <li><span><span class="sq">Kosto e transportit varet nga destinacioni dhe konfirmohet para pagesës</span></span></li>
         <li><span><span class="sq">Çaj: dorëzim deri në 5 ditë pas pagesës, me gjurmim</span></span></li>
         <li><span><span class="sq">Kthim brenda 14 ditëve</span></span></li>
         <li><span><span class="sq">Na kontaktoni për të filluar një kthim</span></span></li>
         <li><span><span class="sq">Çaji duhet të jetë i paçelur dhe në gjendje origjinale</span></span></li>
-        <li><span><span class="sq">Set kavanozësh çaji (vetëm Gjermani): transporti përfshihet, dorëzim rreth 2–3 javë, e drejtë tërheqjeje 14 ditë</span></span></li>
+        
       </ul>
     </div>
 
     <div id="contact">
-      <h2><span class="sq">Kontakt</span></h2>
-      <h3><span class="sq">Na kontaktoni.</span></h3>
+      <h2 class="h"><span class="sq">Na kontaktoni.</span></h2>
+      <p class="sub"><span class="sq">Kontakt</span></p>
       <form id="contact-form" novalidate>
         <div class="field">
           <label for="cf-email"><span class="sq">Email</span></label>
@@ -970,7 +427,7 @@
           <label for="cf-message"><span class="sq">Mesazhi</span></label>
           <textarea id="cf-message" rows="4" required></textarea>
         </div>
-        <p class="cf-note"><span class="sq">Emailin tuaj e përdorim vetëm për t'ju përgjigjur. <a href="privacy.html">Politika e privatësisë</a></span></p>
+        <p class="small cf-note"><span class="sq">Emailin tuaj e përdorim vetëm për t'ju përgjigjur. <a href="privacy.html">Politika e privatësisë</a></span></p>
         <button type="submit" id="cf-btn" class="btn btn-primary"><span class="sq">Dërgo mesazhin →</span></button>
       </form>
       <div id="cf-success" role="status"><span class="sq">✓ Mesazhi u dërgua. Do t'ju kontaktojmë së shpejti.</span></div>
@@ -979,15 +436,31 @@
   </div>
 </section>
 
+<!-- ── FAQ ── -->
+<section class="sec faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 class="h" id="faq-title"><span class="sq">Pyetje <em>të shpeshta</em></span></h2>
+    <div class="list">
+      
+      
+      
+      <details><summary><span class="sq">A paguaj kur dërgoj kërkesën për çaj?</span></summary><p><span class="sq">Jo. Kërkesa është falas dhe pa detyrim. Paguani vetëm nëse e pranoni ofertën tonë me çmimin dhe koston e transportit.</span></p></details>
+      <details><summary><span class="sq">Sa kushton transporti i çajit?</span></summary><p><span class="sq">Varet nga destinacioni. Ju dërgojmë me email koston e saktë të transportit para se të paguani. Për dërgesat në Zvicër mund të shtohen edhe dogana dhe taksa importi.</span></p></details>
+      <details><summary><span class="sq">Sa zgjat dorëzimi i çajit?</span></summary><p><span class="sq">Deri në 5 ditë pas pagesës. Ju dërgojmë me email gjurmimin dhe detajet e mbërritjes.</span></p></details>
+      <details><summary><span class="sq">Në cilat gjuhë përgjigjeni?</span></summary><p><span class="sq">Në shqip, gjermanisht ose anglisht. Zgjidhni gjuhën tuaj në formular.</span></p></details>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <!-- ── STICKY MOBILE CTA ── -->
-<div class="sticky-cta" id="sticky-cta">
-  <p><b>Çaj Mali · 50 g</b><span class="sq">Pa pagesë para konfirmimit</span></p>
-  <a href="#request" class="btn btn-primary"><span class="sq">Kërko çaj</span></a>
+
+<div class="not-de sticky-cta is-hidden">
+  <p><b>Çaj Mali, 50 g</b><span class="sq">Pa pagesë para konfirmimit</span></p>
+  <a href="#request" class="btn btn-gold"><span class="sq">Kërko çaj</span></a>
 </div>
 
-<!-- ── FOOTER ── -->
 <footer class="site-footer">
   <div class="footer-inner">
     <div>
@@ -995,50 +468,25 @@
       <p class="footer-tagline"><span class="sq">Rrënjët në Shqipëri. Bazuar në Barcelonë.</span></p>
     </div>
     <ul class="footer-links">
-      <li><a href="#shop"><span class="sq">Dyqani</span></a></li>
-      <li><a href="#about"><span class="sq">Rreth nesh</span></a></li>
-      <li><a href="#shipping"><span class="sq">Dërgesa &amp; Kthimet</span></a></li>
-      <li><a href="#contact"><span class="sq">Kontakt</span></a></li>
+      
+      <li><a href="./#teas"><span class="sq">Çaji Ynë</span></a></li>
+      <li><a href="./#about"><span class="sq">Rreth nesh</span></a></li>
+      <li><a href="./#shipping"><span class="sq">Dërgesa &amp; Kthimet</span></a></li>
+      <li><a href="./#contact"><span class="sq">Kontakt</span></a></li>
       
       
       
-      <li><a href="privacy.html"><span class="sq">Privatësia</span></a></li>
+      <li><a href="./privacy.html"><span class="sq">Privatësia</span></a></li>
       <li><button type="button" data-cookie-settings><span class="sq">Cilësimet e cookies</span></button></li>
     </ul>
   </div>
-  <p class="footer-legal">
-    
-    <span class="sq">© 2026 Besa Goods · Barcelona, Spanjë · Si partner i Amazon, Besa Goods fiton nga blerjet e kualifikuara.</span>
-    
-  </p>
+  <p class="footer-legal">© 2026 Besa Goods · <span class="sq">Barcelona, Spanjë</span></p>
 </footer>
 
 <script>
 (function () {
   'use strict';
   function lang() { return window.besa ? besa.lang() : (document.documentElement.lang || 'en'); }
-
-  // ── Product filters ──
-  var filterBtns = document.querySelectorAll('.filter-btn');
-  var products = document.querySelectorAll('#products .product');
-  // Hide a category button when no product in it is shown (e.g. while some are hidden in products.json)
-  filterBtns.forEach(function (btn) {
-    var f = btn.getAttribute('data-filter');
-    if (f !== 'all' && !document.querySelector('#products .product[data-cat="' + f + '"]')) btn.hidden = true;
-  });
-  filterBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var f = btn.getAttribute('data-filter');
-      var shown = 0;
-      filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
-      products.forEach(function (p) {
-        var on = f === 'all' || p.getAttribute('data-cat') === f;
-        p.hidden = !on;
-        if (on) shown++;
-      });
-      document.getElementById('product-count').textContent = shown;
-    });
-  });
 
   // ── Request form ──
   var form = document.getElementById('request-form');
@@ -1103,14 +551,6 @@
       window.location.href = 'mailto:besasonos@gmail.com?subject=' + encodeURIComponent('Besa Goods: ' + subject) + '&body=' + encodeURIComponent(message + '\n\nFrom: ' + email);
     });
   });
-
-  // ── Sticky mobile CTA: hide while the request form is on screen ──
-  var sticky = document.getElementById('sticky-cta');
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      sticky.classList.toggle('is-hidden', entries[0].isIntersecting);
-    }, { threshold: 0.05 }).observe(document.getElementById('request'));
-  }
 })();
 </script>
 </body>

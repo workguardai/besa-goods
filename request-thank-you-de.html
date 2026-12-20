@@ -8,42 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600&amp;family=Poppins:wght@300;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/besa.css">
-<script src="assets/besa.js" defer></script>
-<style>
-body { background:linear-gradient(135deg,#F4E9D8,#EADCC4); min-height:100vh; display:flex; flex-direction:column; }
-main { flex:1; display:flex; align-items:center; justify-content:center; padding:3rem 1rem; }
-.card { max-width:560px; width:100%; background:#fff; border:1px solid var(--border2); border-radius:20px; padding:2.25rem 2rem; box-shadow:0 20px 60px rgba(45,74,30,0.10); }
-.check { width:52px; height:52px; border-radius:50%; background:var(--forest); display:flex; align-items:center; justify-content:center; margin-bottom:1.25rem; }
-h1 { font-size:1.7rem; font-weight:700; color:var(--forest); letter-spacing:-0.02em; line-height:1.2; margin-bottom:0.6rem; }
-.lead { font-size:0.95rem; color:var(--muted); line-height:1.7; margin-bottom:1.75rem; }
-.lead strong { color:var(--ink); font-weight:600; }
-h2 { font-size:0.65rem; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--moss); margin-bottom:0.9rem; }
-ol { list-style:none; display:flex; flex-direction:column; gap:12px; margin-bottom:1.5rem; }
-li { display:flex; gap:12px; font-size:0.86rem; color:var(--ink); line-height:1.6; }
-li strong { color:var(--forest); font-weight:600; }
-.num { flex-shrink:0; width:26px; height:26px; border-radius:50%; background:rgba(45,74,30,0.1); color:var(--forest); font-size:0.72rem; font-weight:700; display:flex; align-items:center; justify-content:center; }
-.help { font-size:0.78rem; color:var(--light); line-height:1.7; margin-bottom:1.5rem; }
-.help a { color:var(--forest); font-weight:500; }
-.actions { display:flex; flex-wrap:wrap; gap:10px; }
-.mini-header { padding:1rem 1.5rem; }
-.site-footer { padding-bottom:2.5rem; }
-@media (max-width:540px) { .card { padding:1.6rem 1.25rem; } h1 { font-size:1.4rem; } .actions .btn { flex:1; } }
-
-/* ══ Heritage + crystal look (overrides the rules above) ══ */
-body { background:var(--parchment) var(--folk); }
-.card { border:1.5px solid transparent; border-radius:22px; background:linear-gradient(#fff,#fff) padding-box, var(--prism) border-box; }
-.check { border-radius:0; clip-path:polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background:linear-gradient(145deg, #3A5F28, var(--forest) 55%, var(--teal)); }
-h1 { font-family:var(--serif); font-size:2.3rem; letter-spacing:0; line-height:1.08; }
-.num { border-radius:0; clip-path:var(--diamond); width:30px; height:30px; background:linear-gradient(135deg, var(--ice), var(--amethyst)); font-family:var(--serif); font-size:1rem; font-weight:700; }
-.help a { color:var(--teal); }
-@media (max-width:540px) {
-  h1 { font-size:1.9rem; }
-  /* stack the two buttons full width so longer SQ/DE labels never wrap */
-  .actions { flex-direction:column; }
-  .actions .btn { width:100%; white-space:nowrap; }
-}
-</style>
+<link rel="stylesheet" href="/assets/besa.css">
+<script src="/assets/besa.js" defer></script>
 <script>
 /* A request is a lead, not a purchase. Fire the Lead events once, only when the
    visitor arrived here by submitting the request form (not on reloads or direct
@@ -56,28 +22,24 @@ h1 { font-family:var(--serif); font-size:2.3rem; letter-spacing:0; line-height:1
 })();
 </script>
 </head>
-<body>
-<header class="mini-header">
-  <a href="/de/" class="nav-logo" aria-label="Besa Goods Startseite">
-    <span class="logo-eagle" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2L13 7H17L14 10.5L15.5 15L10 12L4.5 15L6 10.5L3 7H7L10 2Z" fill="white" opacity="0.9"/></svg></span>
-    <span class="logo-name">Besa <span>&amp;</span> Goods</span>
-  </a>
+<body class="ty">
+<header class="site-header">
+  <div class="header-row"><a href="/de/" class="nav-logo" aria-label="Besa Goods Startseite">Besa <span>&amp;</span> Goods</a></div>
 </header>
 <main>
-  <div class="card">
-    <div class="check" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <div class="ty-card">
     <h1>Faleminderit! Ihre Anfrage ist da.</h1>
     <p class="lead">Wir haben Ihre Tee-Anfrage erhalten. <strong>Es wurde keine Zahlung eingezogen.</strong></p>
     <h2>Wie es weitergeht</h2>
-    <ol>
-      <li><span class="num" aria-hidden="true">1</span><span><strong>Wir bestätigen Ihre Bestellung.</strong> Wir beschaffen Ihren Tee und senden Ihnen Preis und Versandkosten für Ihr Land per E-Mail, in der Regel innerhalb von 1–2 Werktagen.</span></li>
-      <li><span class="num" aria-hidden="true">2</span><span><strong>Sie bezahlen nur, wenn Sie zusagen,</strong> über einen sicheren Zahlungslink. Damit ist Ihr Kauf abgeschlossen.</span></li>
-      <li><span class="num" aria-hidden="true">3</span><span><strong>Die Lieferung dauert bis zu 5 Tage nach der Zahlung.</strong> Sendungsverfolgung und Ankunftsdetails erhalten Sie per E-Mail.</span></li>
+    <ol class="steps run">
+      <li><span class="n" aria-hidden="true">1</span><span><strong>Wir bestätigen Ihre Bestellung.</strong> Wir beschaffen Ihren Tee und senden Ihnen Preis und Versandkosten für Ihr Land per E-Mail, in der Regel innerhalb von 1–2 Werktagen.</span></li>
+      <li><span class="n" aria-hidden="true">2</span><span><strong>Sie bezahlen nur, wenn Sie zusagen,</strong> über einen sicheren Zahlungslink. Damit ist Ihr Kauf abgeschlossen.</span></li>
+      <li><span class="n" aria-hidden="true">3</span><span><strong>Die Lieferung dauert bis zu 5 Tage nach der Zahlung.</strong> Sendungsverfolgung und Ankunftsdetails erhalten Sie per E-Mail.</span></li>
     </ol>
-    <p class="help">Keine E-Mail von uns innerhalb von 2 Werktagen? Prüfen Sie Ihren Spam-Ordner oder schreiben Sie an <a href="mailto:besasonos@gmail.com">besasonos@gmail.com</a>.</p>
+    <p class="small help">Keine E-Mail von uns innerhalb von 2 Werktagen? Prüfen Sie Ihren Spam-Ordner oder schreiben Sie an <a href="mailto:besasonos@gmail.com">besasonos@gmail.com</a>.</p>
     <div class="actions">
-      <a class="btn btn-primary" href="/de/#shop">Zurück zum Shop</a>
-      <a class="btn btn-outline" href="/de/essentials.html">Tee-Zubehör</a>
+      <a class="btn btn-primary" href="/de/">Zur Startseite</a>
+      <a class="btn btn-outline" href="/de/teedosen-set/">Zum Teedosen-Set</a>
     </div>
   </div>
 </main>

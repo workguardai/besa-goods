@@ -178,6 +178,20 @@
     return el ? el.textContent.trim() : (a.getAttribute('data-product') || 'unknown');
   }
 
+  // Mobile bottom bar: shown only while no block marked [data-sticky-hide]
+  // (buy card, request form) is on screen.
+  function initStickyCta() {
+    var bar = document.querySelector('.sticky-cta');
+    var blocks = document.querySelectorAll('[data-sticky-hide]');
+    if (!bar || !('IntersectionObserver' in window)) return;
+    var seen = new Set();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+      bar.classList.toggle('is-hidden', seen.size > 0);
+    });
+    blocks.forEach(function (b) { io.observe(b); });
+  }
+
   function init() {
     applyLang(currentLang(), false);
     document.addEventListener('click', function (e) {
@@ -190,6 +204,7 @@
       var amz = e.target.closest('a[href*="amzn.to/"], a[href*="amazon."]');
       if (amz) window.besa.trackAmazonClick(amazonProductName(amz), amz.href, amz.getAttribute('data-product-id'));
     });
+    initStickyCta();
     var c = read(CONSENT_KEY);
     if (c === 'granted') loadTags();
     else if (c !== 'denied') showBanner();

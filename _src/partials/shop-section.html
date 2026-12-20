@@ -1,0 +1,69 @@
+<!-- Amazon shop grid. Rendered by _tools/build.py (@shop-section) only while at least one
+     product in _data/products.json is visible. Switched off since December 2026. -->
+<!-- ── SHOP ── -->
+<section class="section shop" id="shop" aria-labelledby="shop-title">
+  <div class="section-inner">
+    <p class="section-eyebrow"><span class="en">Shop</span><span class="sq">Dyqani</span><span class="de">Shop</span></p>
+    <h2 class="section-title" id="shop-title">
+      <span class="en">Tea, teapots &amp; <em>Albanian coffee</em></span>
+      <span class="sq">Çaj, çajnikë &amp; <em>kafe shqiptare</em></span>
+      <span class="de">Tee, Teekannen &amp; <em>albanischer Kaffee</em></span>
+    </h2>
+    <p class="section-sub">
+      <span class="en">Our own mountain tea, plus the teapots and coffee tools we recommend. Teaware and coffee items are sold and shipped by Amazon.</span>
+      <span class="sq">Çaji ynë i malit, plus çajnikët dhe veglat e kafesë që rekomandojmë. Aksesorët e çajit dhe të kafesë shiten dhe dërgohen nga Amazon.</span>
+      <span class="de">Unser eigener Bergtee sowie die Teekannen und Kaffee-Utensilien, die wir empfehlen. Teegeschirr und Kaffeezubehör werden von Amazon verkauft und versendet.</span>
+    </p>
+
+    <div class="filters" role="group" aria-label="Filter products">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true"><span class="en">All</span><span class="sq">Të gjitha</span><span class="de">Alle</span></button>
+      <button type="button" class="filter-btn" data-filter="tea" aria-pressed="false"><span class="en">Tea</span><span class="sq">Çaj</span><span class="de">Tee</span></button>
+      <button type="button" class="filter-btn" data-filter="teapots" aria-pressed="false"><span class="en">Teapots</span><span class="sq">Çajnikë</span><span class="de">Teekannen</span></button>
+      <button type="button" class="filter-btn" data-filter="coffee" aria-pressed="false"><span class="en">Coffee</span><span class="sq">Kafe</span><span class="de">Kaffee</span></button>
+      <button type="button" class="filter-btn" data-filter="accessories" aria-pressed="false"><span class="en">Accessories</span><span class="sq">Aksesorë</span><span class="de">Zubehör</span></button>
+    </div>
+    <p class="aff-note" role="note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg>
+      <span class="en">As an Amazon Associate I earn from qualifying purchases.</span>
+      <span class="sq">Si partner i Amazon, fitoj nga blerjet e kualifikuara.</span>
+      <span class="de">Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</span>
+    </p>
+    <p class="filter-count" aria-live="polite"><span id="product-count"><!-- @product-count --></span> <span class="en">products</span><span class="sq">produkte</span><span class="de">Produkte</span></p>
+
+    <div class="products" id="products">
+
+      <!-- @amazon-cards category=all sizes=shop -->
+    </div>
+
+    <p class="disclosure">
+      <span class="en">“Buy on Amazon” buttons take you to Amazon; we earn a small commission at no extra cost to you.</span>
+      <span class="sq">Butonat “Bli në Amazon” ju çojnë në Amazon; ne fitojmë një komision të vogël pa kosto shtesë për ju.</span>
+      <span class="de">Die Schaltflächen „Auf Amazon kaufen“ führen zu Amazon; wir erhalten eine kleine Provision, für Sie entstehen keine Mehrkosten.</span>
+    </p>
+  </div>
+</section>
+<script>
+(function () {
+  'use strict';
+  // ── Product filters ──
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var products = document.querySelectorAll('#products .product');
+  // Hide a category button when no product in it is shown (e.g. while some are hidden in products.json)
+  filterBtns.forEach(function (btn) {
+    var f = btn.getAttribute('data-filter');
+    if (f !== 'all' && !document.querySelector('#products .product[data-cat="' + f + '"]')) btn.hidden = true;
+  });
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      products.forEach(function (p) {
+        var on = f === 'all' || p.getAttribute('data-cat') === f;
+        p.hidden = !on;
+        if (on) shown++;
+      });
+      document.getElementById('product-count').textContent = shown;
+    });
+  });
+})();
+</script>
