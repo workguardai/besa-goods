@@ -34,7 +34,7 @@
    "email": "besasonos@gmail.com",
    "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Madrid",
+    "addressLocality": "Barcelona",
     "addressCountry": "ES"
    }
   },
@@ -331,6 +331,22 @@
   .sticky-cta::before { content:''; position:absolute; left:0; right:0; top:0; height:1px; background:var(--prism); opacity:.7; }
   .sticky-cta b { font-family:var(--serif); font-size:1.12rem; font-weight:700; }
 }
+.jar-hero{ position:relative; color:#FAF7F2; background:radial-gradient(120% 120% at 75% 30%, #A6261F 0%, #8E1F1B 40%, #3B0B0A 100%); overflow:hidden; }
+.jar-hero::before{ content:''; position:absolute; inset:0; background:var(--folk-gold); opacity:.9; pointer-events:none; }
+.jh-in{ position:relative; max-width:1100px; margin:0 auto; padding:3rem 1.5rem; display:grid; grid-template-columns:1.2fr .8fr; gap:2.5rem; align-items:center; }
+.jh-eyebrow{ font-size:.7rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:#DDB94E; margin:0 0 .6rem; }
+.jar-hero h2{ font-family:var(--serif); font-weight:700; font-size:clamp(2.6rem,7vw,4.6rem); line-height:.98; margin:0 0 1rem; color:#FAF7F2; }
+.jar-hero h2 em{ display:block; font-style:italic; font-weight:600; color:#DDB94E; font-size:.5em; margin-top:.3em; }
+.jh-lead{ max-width:480px; line-height:1.8; color:rgba(250,247,242,.9); margin:0 0 1.2rem; }
+.jh-facts{ list-style:none; padding:0; margin:0 0 1.4rem; display:flex; flex-wrap:wrap; gap:1rem 1.8rem; }
+.jh-facts li{ font-size:.74rem; letter-spacing:.06em; color:rgba(250,247,242,.85); }
+.jh-facts b{ display:block; font-family:var(--serif); font-size:1.35rem; letter-spacing:0; color:#DDB94E; }
+.jh-actions{ display:flex; flex-wrap:wrap; gap:10px; }
+.jh-buy{ background:#FAF7F2; color:#8E1F1B; font-weight:600; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; padding:.95rem 1.8rem; border-radius:999px; text-decoration:none; }
+.jh-more{ border:1.5px solid #DDB94E; color:#FAF7F2; font-weight:500; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; padding:.95rem 1.6rem; border-radius:999px; text-decoration:none; }
+.jh-note{ font-size:.74rem; margin:.8rem 0 0; color:rgba(250,247,242,.8); }
+.jh-img{ width:100%; max-width:340px; height:auto; aspect-ratio:4/5; object-fit:cover; justify-self:center; border-radius:999px 999px 28px 28px; border:3px solid #DDB94E; box-shadow:0 30px 70px rgba(0,0,0,.5), 0 0 0 10px rgba(221,185,78,.14); }
+@media(max-width:800px){ .jh-in{ grid-template-columns:1fr; padding:2rem 1.25rem 2.5rem; } .jh-img{ order:-1; max-width:240px; } }
 </style>
 </head>
 <body>
@@ -369,6 +385,7 @@
 <main id="main">
 
 <!-- ── HERO ── -->
+
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-text">
     <p class="pre-badge"><span class="pre-dot" aria-hidden="true"></span>
@@ -494,7 +511,7 @@
       <article class="product" data-cat="tea">
         <div class="product-media tea-2-bg">
           <svg viewBox="0 0 260 240" width="70%" fill="none" aria-hidden="true"><path d="M130 200 L130 80" stroke="#3A5A1E" stroke-width="2" stroke-linecap="round" opacity="0.7"/><path d="M130 170 L100 148M130 148 L94 122M130 126 L102 106M130 158 L162 136M130 136 L166 110M130 114 L158 96" stroke="#3A5A1E" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/><ellipse cx="98" cy="145" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(-40 98 145)"/><ellipse cx="90" cy="119" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(-50 90 119)"/><ellipse cx="100" cy="103" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(-35 100 103)"/><ellipse cx="164" cy="133" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(42 164 133)"/><ellipse cx="168" cy="107" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(52 168 107)"/><ellipse cx="160" cy="93" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(38 160 93)"/><circle cx="130" cy="76" r="8" fill="#5A7A3E" opacity="0.7"/><circle cx="130" cy="76" r="5" fill="#8FA67A" opacity="0.8"/><circle cx="130" cy="76" r="2.5" fill="#C8DEB0"/></svg>
-          <span class="product-badge badge-dark"><span class="en">Coming later 2026</span></span>
+          <span class="product-badge badge-dark"><span class="en">Coming soon</span></span>
         </div>
         <div class="product-body">
           <p class="product-meta"><span class="en">Tea · Besa Goods</span></p>
@@ -689,7 +706,7 @@
     <p class="section-eyebrow"><span class="en">Our collection</span></p>
     <h2 class="section-title" id="teas-title"><span class="en">Two varieties. One origin.</span></h2>
     <p class="section-sub">
-      <span class="en">Çaj Mali can be requested now. Bari i Malit joins the collection later in 2026.</span>
+      <span class="en">Çaj Mali can be requested now. Bari i Malit joins the collection soon.</span>
       
       
     </p>
@@ -722,7 +739,7 @@
           <svg viewBox="0 0 260 240" width="260" height="240" fill="none"><path d="M130 200 L130 80" stroke="#3A5A1E" stroke-width="2" stroke-linecap="round" opacity="0.7"/><path d="M130 170 L100 148M130 148 L94 122M130 126 L102 106M130 104 L108 88M130 158 L162 136M130 136 L166 110M130 114 L158 96" stroke="#3A5A1E" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/><ellipse cx="98" cy="145" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(-40 98 145)"/><ellipse cx="90" cy="119" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(-50 90 119)"/><ellipse cx="100" cy="103" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(-35 100 103)"/><ellipse cx="106" cy="85" rx="10" ry="5" fill="#5A7A3E" opacity="0.5" transform="rotate(-45 106 85)"/><ellipse cx="164" cy="133" rx="16" ry="7" fill="#3A5A1E" opacity="0.6" transform="rotate(42 164 133)"/><ellipse cx="168" cy="107" rx="14" ry="6.5" fill="#4A6A2E" opacity="0.55" transform="rotate(52 168 107)"/><ellipse cx="160" cy="93" rx="12" ry="5.5" fill="#3A5A1E" opacity="0.5" transform="rotate(38 160 93)"/><circle cx="130" cy="76" r="8" fill="#5A7A3E" opacity="0.7"/><circle cx="130" cy="76" r="5" fill="#8FA67A" opacity="0.8"/><circle cx="130" cy="76" r="2.5" fill="#C8DEB0" opacity="0.9"/><circle cx="96" cy="143" r="4" fill="#7A9A5C" opacity="0.65"/><circle cx="166" cy="131" r="4" fill="#7A9A5C" opacity="0.65"/><line x1="80" y1="205" x2="180" y2="205" stroke="#4A6A2E" stroke-width="0.8" opacity="0.25"/></svg>
         </div>
         <div class="tea-body">
-          <p class="status-badge status-soon"><span class="en">Coming later 2026</span></p>
+          <p class="status-badge status-soon"><span class="en">Coming soon</span></p>
           <p class="tea-origin"><span class="en">Accursed Mountains · 1,500m+</span></p>
           <h3 class="tea-name">Bari i Malit</h3>
           <p class="tea-name-sub"><span class="en">Wild alpine herb blend</span></p>
@@ -768,7 +785,7 @@
         <div class="fact-item"><div class="fact-val">1,200m</div><div class="fact-label"><span class="en">Minimum altitude</span></div></div>
         <div class="fact-item"><div class="fact-val">100%</div><div class="fact-label"><span class="en">Wild harvested</span></div></div>
         <div class="fact-item"><div class="fact-val">0</div><div class="fact-label"><span class="en">Additives</span></div></div>
-        <div class="fact-item"><div class="fact-val">EU</div><div class="fact-label"><span class="en">Shipping from Madrid</span></div></div>
+        <div class="fact-item"><div class="fact-val">EU</div><div class="fact-label"><span class="en">Shipping from Barcelona</span></div></div>
       </div>
     </div>
     <div class="origin-visual">
@@ -858,7 +875,7 @@
             <label for="rq-tea"><span class="en">Tea</span></label>
             <select id="rq-tea" name="tea" required>
               <option value="Caj Mali 50 g">Çaj Mali — 50 g</option>
-              <option value="Bari i Malit (register interest)">Bari i Malit — register interest (later 2026)</option>
+              <option value="Bari i Malit (register interest)">Bari i Malit — register interest (coming soon)</option>
             </select>
           </div>
           <div class="field">
@@ -917,7 +934,7 @@
   <div class="section-inner about-grid">
     <div>
       <h2><span class="en">About Us</span></h2>
-      <h3><span class="en">Rooted in Albania.<br>Based in Madrid.</span></h3>
+      <h3><span class="en">Rooted in Albania.<br>Based in Barcelona.</span></h3>
       <p>
         <span class="en">Besa Goods was founded with a simple belief: the best things come from the mountain, unchanged. We source Albanian mountain tea directly from local families who have harvested it at altitudes above 1,200 metres for generations. No middlemen, no additives, no compromises.</span>
         
@@ -930,10 +947,11 @@
       <h3><span class="en">Simple &amp; fair.</span></h3>
       <ul class="ship-list">
         <li><span><span class="en">Shipping cost depends on the destination and is confirmed before you pay</span></span></li>
-        <li><span><span class="en">Delivery up to 5 days after payment, with tracking</span></span></li>
+        <li><span><span class="en">Tea: delivery up to 5 days after payment, with tracking</span></span></li>
         <li><span><span class="en">14-day return window</span></span></li>
         <li><span><span class="en">Contact us to start a return</span></span></li>
-        <li><span><span class="en">Products must be unopened and in original condition</span></span></li>
+        <li><span><span class="en">Tea must be unopened and in original condition</span></span></li>
+        <li><span><span class="en">Tea jar set (Germany only): shipping included, delivery about 2–3 weeks, 14-day right of withdrawal</span></span></li>
       </ul>
     </div>
 
@@ -975,19 +993,22 @@
   <div class="footer-inner">
     <div>
       <div class="footer-logo">Besa <span>&amp;</span> Goods</div>
-      <p class="footer-tagline"><span class="en">Rooted in Albania. Based in Madrid.</span></p>
+      <p class="footer-tagline"><span class="en">Rooted in Albania. Based in Barcelona.</span></p>
     </div>
     <ul class="footer-links">
       <li><a href="#shop"><span class="en">Shop</span></a></li>
       <li><a href="#about"><span class="en">About</span></a></li>
       <li><a href="#shipping"><span class="en">Shipping &amp; Returns</span></a></li>
       <li><a href="#contact"><span class="en">Contact</span></a></li>
+      
+      
+      
       <li><a href="privacy.html"><span class="en">Privacy</span></a></li>
       <li><button type="button" data-cookie-settings><span class="en">Cookie settings</span></button></li>
     </ul>
   </div>
   <p class="footer-legal">
-    <span class="en">© 2026 Besa Goods · Madrid, Spain · As an Amazon Associate, Besa Goods earns from qualifying purchases.</span>
+    <span class="en">© 2026 Besa Goods · Barcelona, Spain · As an Amazon Associate, Besa Goods earns from qualifying purchases.</span>
     
     
   </p>

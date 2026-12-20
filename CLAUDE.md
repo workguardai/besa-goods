@@ -12,7 +12,7 @@ the source, rebuild, commit source and output together.
 Sells Albanian mountain tea (Çaj Mali) on a **request-first** basis and
 recommends teaware / Albanian coffee accessories through Amazon affiliate
 links. Audience: Albanian diaspora and tourists, mainly UK and Germany.
-Business base: Madrid.
+Business base: Barcelona (Placa del Mercat 24, pral 3, 08018; address shown in the Impressum).
 
 ## Rules for working here
 

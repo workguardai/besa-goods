@@ -37,8 +37,12 @@ PAGES = [
     ('essentials.html', 'essentials.html', 'essentials', LANGS),
     ('privacy.html', 'privacy.html', 'privacy', LANGS),
     ('albanischer-bergtee.html', 'albanischer-bergtee/index.html', 'albanischer-bergtee/', ['de']),
+    ('teedosen-set.html', 'teedosen-set/index.html', 'teedosen-set/', ['de']),
+    ('impressum.html', 'impressum/index.html', 'impressum/', ['de']),
+    ('widerruf.html', 'widerruf/index.html', 'widerruf/', ['de']),
+    ('agb.html', 'agb/index.html', 'agb/', ['de']),
 ]
-SITEMAP_PRIORITY = {'': '1.0', 'albanischer-bergtee/': '0.8', 'essentials': '0.7', 'privacy': '0.2'}
+SITEMAP_PRIORITY = {'': '1.0', 'albanischer-bergtee/': '0.8', 'teedosen-set/': '0.8', 'impressum/': '0.2', 'widerruf/': '0.2', 'agb/': '0.2', 'essentials': '0.7', 'privacy': '0.2'}
 
 
 def page_url(lang, path):
@@ -214,7 +218,7 @@ def json_ld(lang):
         '@graph': [
             {'@type': 'Organization', '@id': f'{SITE}/#organization', 'name': 'Besa Goods',
              'url': f'{SITE}/', 'email': 'besasonos@gmail.com',
-             'address': {'@type': 'PostalAddress', 'addressLocality': 'Madrid', 'addressCountry': 'ES'}},
+             'address': {'@type': 'PostalAddress', 'addressLocality': 'Barcelona', 'addressCountry': 'ES'}},
             {'@type': 'WebSite', '@id': f'{SITE}/#website', 'url': f'{SITE}/', 'name': 'Besa Goods',
              'inLanguage': ['en', 'de', 'sq'], 'publisher': {'@id': f'{SITE}/#organization'}},
             {'@type': 'Product', '@id': f'{home}#caj-mali', 'name': name, 'description': desc,
@@ -472,6 +476,10 @@ if __name__ == '__main__':
                 raise SystemExit(f'Duplicate title on {target} and {titles[title]}')
             titles[title] = target
     print('sitemap urls:', sitemap())
+    for src, *_ in PAGES:
+        f = os.path.join('_src', src)
+        if os.path.exists(f) and 'REPLACE_WITH_STRIPE_LINK' in open(f, encoding='utf-8').read():
+            print(f'NOT READY TO PUBLISH: {src} still has REPLACE_WITH_STRIPE_LINK (Stripe Payment Link missing)')
     hidden = [p['id'] for p in PRODUCTS['products'] if p.get('hidden')]
     if hidden:
         print('hidden products (not on any page):', ', '.join(hidden))

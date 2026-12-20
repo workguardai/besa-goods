@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://besagoods.com/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://besagoods.com/de/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/"/>
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://besagoods.com/sq/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/"/>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://besagoods.com/essentials</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/essentials"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/essentials"/>
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://besagoods.com/de/essentials</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/essentials"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/essentials"/>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://besagoods.com/sq/essentials</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/essentials"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/essentials"/>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://besagoods.com/privacy</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/privacy"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/privacy"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://besagoods.com/de/privacy</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/privacy"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/privacy"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://besagoods.com/sq/privacy</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/privacy"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/privacy"/>
@@ -84,8 +84,32 @@
   </url>
   <url>
     <loc>https://besagoods.com/de/albanischer-bergtee/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/albanischer-bergtee/"/>
+  </url>
+  <url>
+    <loc>https://besagoods.com/de/teedosen-set/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/teedosen-set/"/>
+  </url>
+  <url>
+    <loc>https://besagoods.com/de/impressum/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/impressum/"/>
+  </url>
+  <url>
+    <loc>https://besagoods.com/de/widerruf/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/widerruf/"/>
+  </url>
+  <url>
+    <loc>https://besagoods.com/de/agb/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/agb/"/>
   </url>
 </urlset>
