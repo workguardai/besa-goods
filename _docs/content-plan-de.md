@@ -50,7 +50,7 @@ Link the hub from the German footer and from the landing page.
 - **Links:** CTA box → `/de/#request`; "So funktioniert's" → `/de/#how`; landing page
 - **Length:** ~900 words, 2 photos (alps banner, dried tea)
 
-### 2. Bergtee richtig zubereiten: Schritt für Schritt
+### 2. Bergtee richtig zubereiten: Schritt für Schritt (WRITTEN, December 2026)
 - **URL:** `/de/ratgeber/bergtee-zubereiten/`
 - **Keywords:** Bergtee zubereiten, griechischer Bergtee Zubereitung, Sideritis Tee zubereiten, Çaj Mali zubereiten
 - **Title:** Bergtee zubereiten: Menge, Temperatur & Ziehzeit | Besa Goods

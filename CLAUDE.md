@@ -41,6 +41,7 @@ Business base: Barcelona (Placa del Mercat 24, pral 3, 08018; address shown in t
 |---|---|
 | `_src/index.html` | **Source** of the home page. German: jar-set hero with buy card, strip, set details, then the shared tea part. EN/SQ: tea hero with request card. Shared: teas (`#teas`), how it works (`#how`), **request form** (`#request`), origin, about / shipping / contact, FAQ, sticky mobile bar. |
 | `_src/teedosen-set.html` | **Source** (German only): jar-set product page with Product JSON-LD. Same hero and buy card as the German home page; change both. |
+| `_src/ratgeber-bergtee-zubereiten.html` | **Source** (German only): brewing guide at `/de/ratgeber/bergtee-zubereiten/`, first article of the content plan. Copy it as the pattern for the next ones. No health claims, no species name until the supplier confirms it. |
 | `_src/impressum.html`, `widerruf.html`, `agb.html` | **Sources** (German only): legal pages. |
 | `_src/partials/header.html`, `footer.html` | Shared header and footer, included with `<!-- @header base=./ -->` / `<!-- @footer base=/de/ -->` (`./` on multilingual pages, `/de/` on German-only ones). |
 | `_src/partials/shop-section.html`, `_src/essentials.html` | **Parked** Amazon shop grid and essentials page. Not built at the moment. |
