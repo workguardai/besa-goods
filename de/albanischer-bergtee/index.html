@@ -21,269 +21,191 @@
 <link rel="stylesheet" href="/assets/besa.css">
 <script src="/assets/besa.js" defer></script>
 <style>
-/* Ads landing page (German). Links only to the request form and the on-site
-   shop — never directly to Amazon. */
-.wrap { max-width:1100px; margin:0 auto; padding:0 1.5rem; }
-.eyebrow { font-size:0.68rem; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--moss); margin-bottom:0.6rem; }
-h1, h2 { font-family:var(--serif); font-weight:700; color:var(--forest); letter-spacing:-0.01em; line-height:1.05; }
-h1 em, h2 em { font-style:italic; font-weight:600; color:var(--earth); }
-p { line-height:1.8; }
-
-.lp-hero { display:grid; gap:2rem; align-items:center; padding-top:2.5rem; padding-bottom:3rem; }
-.lp-hero h1 { font-size:clamp(2.6rem, 8vw, 4.2rem); margin-bottom:0.9rem; }
-.lp-hero .lead { font-size:1rem; color:var(--muted); max-width:520px; margin-bottom:1.5rem; }
-.cities { display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin-bottom:1.5rem; }
-.cities li { font-size:0.74rem; font-weight:500; letter-spacing:0.06em; padding:6px 14px; border-radius:999px;
-  border:1px solid transparent; background:linear-gradient(#F7EDD3,#F7EDD3) padding-box, var(--prism) border-box; color:var(--ink); }
-.actions { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:0.75rem; }
-.note { font-size:0.76rem; color:var(--muted); }
-.lp-media { padding:12px; clip-path:var(--facet);
-  background:conic-gradient(from 200deg, var(--ice), var(--amethyst), var(--gold-pale), var(--mint), var(--ice)); }
-.lp-media img { width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; clip-path:var(--facet); }
-
-.trust { position:relative; background:var(--forest) var(--folk-gold); color:#fff; }
-.trust::before { content:''; position:absolute; left:0; right:0; top:0; height:1px; background:var(--prism); opacity:.7; }
-.trust ul { max-width:1100px; margin:0 auto; padding:1rem 1.5rem; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:0.75rem 1.5rem; }
-.trust li { font-size:0.8rem; line-height:1.45; color:rgba(255,255,255,.88); }
-.trust strong { display:block; color:#fff; font-weight:600; }
-
-.sec { padding:3.5rem 0; }
-.sec h2 { font-size:clamp(2rem, 6vw, 2.7rem); margin-bottom:0.8rem; }
-.sec .intro { color:var(--muted); max-width:640px; margin-bottom:1.75rem; }
-.two { display:grid; gap:1.25rem; }
-.panel { background:linear-gradient(#fff,#fff) padding-box, var(--prism-soft) border-box; border:1.5px solid transparent; border-radius:20px; padding:1.5rem; }
-.panel h3 { font-family:var(--serif); font-size:1.55rem; color:var(--forest); margin-bottom:0.5rem; line-height:1.1; }
-.panel p { font-size:0.88rem; color:var(--ink); margin-bottom:0.9rem; }
-.panel ul { list-style:none; display:flex; flex-direction:column; gap:8px; margin-bottom:1.1rem; }
-.panel li { display:flex; gap:10px; font-size:0.86rem; line-height:1.6; }
-.panel li::before { content:''; flex-shrink:0; width:9px; height:9px; margin-top:8px; background:var(--teal); transform:rotate(45deg); }
-.sq-line { font-family:var(--serif); font-style:italic; font-weight:600; font-size:1.15rem; color:var(--earth); margin-bottom:0.9rem; }
-.community { background:var(--parchment) var(--folk); }
-
-.steps { list-style:none; display:grid; gap:12px; }
-.steps li { display:flex; gap:14px; align-items:flex-start; background:rgba(255,255,255,.8); border:1px solid var(--border); border-radius:14px; padding:1rem; font-size:0.86rem; line-height:1.6; }
-.steps .n { flex-shrink:0; width:32px; height:32px; display:flex; align-items:center; justify-content:center; clip-path:var(--diamond);
-  background:linear-gradient(135deg, var(--ice), var(--amethyst)); color:var(--forest); font-family:var(--serif); font-weight:700; font-size:1.05rem; }
-.steps strong { color:var(--forest); font-weight:600; display:block; }
-
-.offer { display:grid; gap:1.25rem; }
-.offer-card { display:grid; grid-template-columns:110px 1fr; gap:1rem; align-items:center; }
-.offer-card img { width:110px; height:110px; object-fit:cover; border-radius:14px; }
-.offer-card h3 { margin-bottom:0.25rem; }
-.price { font-size:1.05rem; font-weight:600; margin-bottom:0.25rem; }
-.price small { font-size:0.72rem; font-weight:300; color:var(--light); }
-
-.faq details { background:#fff; border:1px solid var(--border); border-radius:14px; padding:0.9rem 1.1rem; margin-bottom:10px; }
-.faq summary { cursor:pointer; font-weight:500; color:var(--forest); font-size:0.92rem; }
-.faq details p { font-size:0.86rem; color:var(--ink); margin-top:0.6rem; }
-
-.final { text-align:center; background:var(--parchment) var(--folk); }
-.final .intro { margin-left:auto; margin-right:auto; }
-.final .actions { justify-content:center; }
-
-@media (min-width:900px) {
-  .wrap { padding:0 2rem; }
-  .lp-hero { grid-template-columns:1.05fr 1fr; gap:3rem; padding-top:3.5rem; padding-bottom:4rem; }
-  .trust ul { grid-template-columns:repeat(4,1fr); padding:1rem 2rem; }
-  .two, .offer { grid-template-columns:1fr 1fr; }
-  .steps { grid-template-columns:repeat(4,1fr); }
-  .steps li { flex-direction:column; }
-  .sec { padding:4.5rem 0; }
-  .panel { padding:2rem; }
-}
-@media (max-width:899px) {
-  .lp-media { order:-1; padding:8px; }
-  .lp-media img { aspect-ratio:16/10; }
-}
+.lp .big { --fit:13.6; }
+.cities { list-style:none; display:flex; flex-wrap:wrap; gap:0.4rem 1.4rem; margin-top:1.5rem; }
+.cities li { font-family:var(--serif); font-weight:700; font-size:1.5rem; line-height:1.2; color:var(--kilim); }
+.sq-line { font-family:var(--serif); font-style:italic; font-weight:600; font-size:1.45rem; line-height:1.3; color:var(--kilim); margin-bottom:1.1rem; }
 </style>
 </head>
 <body>
+<!-- Ads landing page (German). Links only to the request form and on-site pages. -->
 <a class="skip-link" href="#main">Zum Inhalt</a>
 
 <header class="site-header">
   <div class="header-row">
-    <a href="/de/" class="nav-logo" aria-label="Besa Goods">
-      <span class="logo-eagle" aria-hidden="true">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2L13 7H17L14 10.5L15.5 15L10 12L4.5 15L6 10.5L3 7H7L10 2Z" fill="white" opacity="0.9"/></svg>
-      </span>
-      <span class="logo-name">Besa <span>&amp;</span> Goods</span>
-    </a>
-    <nav class="header-nav" aria-label="Hauptmenü">
+    <a href="/de/" class="nav-logo" aria-label="Besa Goods">Besa <span>&amp;</span> Goods</a>
+    <nav class="header-nav" aria-label="Menü">
       <ul class="nav-links">
-        <li><a href="#community">Albanische Community</a></li>
-        <li><a href="#teeliebhaber">Für Teeliebhaber</a></li>
-        <li><a href="#ablauf">So funktioniert's</a></li>
-        <li><a href="#faq">Fragen</a></li>
-        <li><a href="/de/#shop">Shop</a></li>
-        <li><a href="/de/#gifts" class="nav-gifts"><svg class="folk-star" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 6.3L21 4.6l-2.7 6.4L24 12l-5.7 1 2.7 6.4-6.4-2.7L12 23l-2.6-6.3L3 19.4l2.7-6.4L0 12l5.7-1L3 4.6l6.4 2.7Z" fill="currentColor"/></svg><span class="de">Geschenkideen</span></a></li>
+        <li class="de"><a href="/de/teedosen-set/">Teedosen-Set</a></li>
+        <li><a href="/de/#teas"><span class="de">Unser Tee</span></a></li>
+        
+        
+        <li><a href="/de/#how"><span class="de">So funktioniert's</span></a></li>
+        <li><a href="/de/#about"><span class="de">Über uns</span></a></li>
+        <li><a href="/de/#contact"><span class="de">Kontakt</span></a></li>
       </ul>
     </nav>
     <div class="header-actions">
-      <div class="lang-toggle" role="group" aria-label="Sprache">
+      <div class="lang-toggle" role="group" aria-label="Language / Gjuha / Sprache">
         <a class="lang-btn" href="/" hreflang="en" lang="en">EN</a>
         <a class="lang-btn" href="/sq/" hreflang="sq" lang="sq">SQ</a>
         <a class="lang-btn" href="/de/albanischer-bergtee/" hreflang="de" lang="de" aria-current="page">DE</a>
       </div>
-      <a href="/de/#request" class="btn btn-primary header-cta">Tee anfragen</a>
+      <a href="/de/#request" class="btn btn-gold header-cta"><span class="de">Tee anfragen</span></a>
     </div>
   </div>
 </header>
 
 <main id="main">
-  <section class="wrap lp-hero" aria-labelledby="lp-title">
+<section class="hero lp" aria-labelledby="lp-title">
+  <div class="hero-in">
+    <div class="hero-head">
+      <h1 class="big" id="lp-title">Albanischer<br>Bergtee<em>direkt aus den Bergen</em></h1>
+    </div>
+    <p class="hero-lead">Çaj Mali für alle in München, Zürich, Hamburg und Berlin, die ihn von zu Hause kennen oder ihn entdecken möchten. Sie fragen unverbindlich an, wir bestätigen Preis und Versand per E-Mail, und Sie bezahlen erst danach.</p>
+    <img class="arch" src="/images/caj-mali-square.jpg" srcset="/images/caj-mali-square-360.jpg 360w, /images/caj-mali-square.jpg 720w" sizes="(max-width:960px) 320px, 400px" width="720" height="720" fetchpriority="high" alt="Ein Bund getrockneter Çaj Mali neben einer Tasse Bergtee">
+    <ul class="hero-facts row">
+      <li><b>1.200m+</b>Höhe</li>
+      <li><b>100%</b>Natürlich</li>
+      <li><b>0mg</b>Koffein</li>
+    </ul>
+    <div class="buy" data-sticky-hide>
+      <div class="buy-in">
+        <p class="buy-name">Çaj Mali, 50 g</p>
+        <p class="buy-sub">Endpreis und Versand werden vor der Zahlung per E-Mail bestätigt.</p>
+        <div class="buy-row"><span>Auf Bestellung</span><span>Jetzt keine Zahlung</span></div>
+      </div>
+      <a class="buy-go" href="/de/#request"><span class="q">50 g</span><span>Tee anfragen</span><span class="p">€12,90</span></a>
+      <p class="paynote">Die Anfrage ist kostenlos und unverbindlich.</p>
+    </div>
+  </div>
+</section>
+<div class="zig" aria-hidden="true"></div>
+
+<section class="strip" aria-label="Das Wichtigste">
+  <ul>
+    <li><strong>Herkunft</strong>Wild geerntet in den albanischen Alpen</li>
+    <li><strong>Jetzt keine Zahlung</strong>Bezahlung erst nach unserer Bestätigung</li>
+    <li><strong>Versand</strong>Kosten je nach Zielland, vor der Zahlung bestätigt</li>
+    <li><strong>Antwort</strong>Auf Deutsch, Albanisch oder Englisch</li>
+  </ul>
+</section>
+
+<section class="sec sec-paper" id="community" aria-labelledby="community-title">
+  <div class="wrap two">
     <div>
-      <p class="eyebrow">Çaj Mali · Wild geerntet · Albanische Alpen</p>
-      <h1 id="lp-title">Albanischer Bergtee, <em>direkt aus den Bergen</em></h1>
-      <p class="lead">Çaj Mali für alle in München, Zürich, Hamburg und Berlin, die ihn von zu Hause kennen oder ihn entdecken möchten. Sie fragen unverbindlich an, wir bestätigen Preis und Versand per E-Mail, und Sie bezahlen erst danach.</p>
-      <ul class="cities" aria-label="Städte">
-        <li>München</li><li>Zürich</li><li>Hamburg</li><li>Berlin</li>
+      <h2 class="h" id="community-title">Der Tee <em>von zu Hause</em></h2>
+      <p class="intro">Ob in München, Zürich, Hamburg oder Berlin: Çaj Mali gehört für viele Familien einfach dazu, beim Besuch, am Abend, im Winter. Wir bringen ihn direkt aus Albanien zu Ihnen.</p>
+      <ul class="cities" aria-label="Städte"><li>München</li><li>Zürich</li><li>Hamburg</li><li>Berlin</li></ul>
+    </div>
+    <div class="panel">
+      <p class="sq-line" lang="sq">Çaj mali si në shtëpi. Na shkruani në shqip, ju përgjigjemi në shqip.</p>
+      <ul class="dots">
+        <li>Wild geernteter Bergtee aus den albanischen Alpen, gesammelt über 1.200 m</li>
+        <li>Anfrage und Antwort gerne auf Albanisch: im Formular „Shqip“ wählen</li>
+        <li>Schön als Mitbringsel für Familienbesuche</li>
       </ul>
       <div class="actions">
-        <a href="/de/#request" class="btn btn-primary">Tee jetzt anfragen</a>
-        <a href="/de/#shop" class="btn btn-outline">Zum Shop</a>
-      </div>
-      <p class="note">Keine Zahlung bei der Anfrage · 50 g · €12,90 zzgl. Versand</p>
-    </div>
-    <div class="lp-media">
-      <img src="/images/besa-tea-hero.jpg" srcset="/images/besa-tea-hero-720.jpg 720w, /images/besa-tea-hero.jpg 1280w"
-        sizes="(max-width:900px) calc(100vw - 3rem), 520px" width="1280" height="720" fetchpriority="high"
-        alt="Getrockneter Bergtee und eine Tasse Tee vor einem grünen Bergtal in Albanien">
-    </div>
-  </section>
-
-  <section class="trust" aria-label="Das Wichtigste">
-    <ul>
-      <li><strong>Herkunft</strong>Wild geerntet in den albanischen Alpen</li>
-      <li><strong>Jetzt keine Zahlung</strong>Bezahlung erst nach unserer Bestätigung</li>
-      <li><strong>Versand</strong>Kosten je nach Zielland, vor der Zahlung bestätigt</li>
-      <li><strong>Antwort</strong>Auf Deutsch, Albanisch oder Englisch</li>
-    </ul>
-  </section>
-
-  <section class="sec community" id="community" aria-labelledby="community-title">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Für die albanische Community</p>
-        <h2 id="community-title">Der Tee <em>von zu Hause</em></h2>
-        <p class="intro">Ob in München, Zürich, Hamburg oder Berlin: Çaj Mali gehört für viele Familien einfach dazu, beim Besuch, am Abend, im Winter. Wir bringen ihn direkt aus Albanien zu Ihnen.</p>
-      </div>
-      <div class="panel">
-        <p class="sq-line" lang="sq">Çaj mali si në shtëpi. Na shkruani në shqip, ju përgjigjemi në shqip.</p>
-        <ul>
-          <li>Wild geernteter Bergtee aus den albanischen Alpen, gesammelt über 1.200 m</li>
-          <li>Anfrage und Antwort gerne auf Albanisch: im Formular „Shqip“ wählen</li>
-          <li>Schön als Mitbringsel für Familienbesuche</li>
-        </ul>
-        <div class="actions">
-          <a href="/de/#request" class="btn btn-primary">Tee anfragen</a>
-          <a href="/sq/" class="btn btn-outline" lang="sq">Faqja në shqip</a>
-        </div>
+        <a href="/de/#request" class="btn btn-primary">Tee anfragen</a>
+        <a href="/sq/" class="btn btn-outline" lang="sq">Faqja në shqip</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec" id="teeliebhaber" aria-labelledby="tea-title">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Für Teeliebhaber</p>
-        <h2 id="tea-title">Neu entdecken: <em>Çaj Mali</em></h2>
-        <p class="intro">Ein wildes Bergkraut aus dem albanischen Hochland, in albanischen Haushalten seit Generationen aufgebrüht. Warm, erdig, mit blumigen Noten und einem Hauch Honig. Von Natur aus koffeinfrei.</p>
-      </div>
-      <div class="panel">
-        <h3>Was Sie bekommen</h3>
-        <ul>
-          <li>Çaj Mali, 50 g, natürlich getrocknet, ohne Zusatzstoffe</li>
-          <li>Auf Bestellung beschafft und von Hand in Barcelona verpackt</li>
-          <li>Zubereitung: ein gehäufter Teelöffel pro Tasse, 5–7 Minuten ziehen lassen</li>
-        </ul>
-        <div class="actions">
-          <a href="/de/#request" class="btn btn-primary">Tee anfragen</a>
-          <a href="/de/essentials.html" class="btn btn-outline">Passende Teekannen</a>
-        </div>
-      </div>
+<section class="sec" id="teeliebhaber" aria-labelledby="tea-title">
+  <div class="wrap two">
+    <img class="photo" src="/images/albanian-peaks.jpg" width="752" height="500" loading="lazy" decoding="async" alt="Felsgipfel und grüne Hänge in den albanischen Alpen">
+    <div>
+      <h2 class="h" id="tea-title">Neu entdecken: <em>Çaj Mali</em></h2>
+      <p class="intro">Ein wildes Bergkraut aus dem albanischen Hochland, in albanischen Haushalten seit Generationen aufgebrüht. Warm, erdig, mit blumigen Noten und einem Hauch Honig. Von Natur aus koffeinfrei.</p>
+      <ul class="dots" style="margin-top:1.5rem">
+        <li>Çaj Mali, 50 g, natürlich getrocknet, ohne Zusatzstoffe</li>
+        <li>Auf Bestellung beschafft und von Hand in Barcelona verpackt</li>
+        <li>Zubereitung: ein gehäufter Teelöffel pro Tasse, 5–7 Minuten ziehen lassen</li>
+      </ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec community" id="ablauf" aria-labelledby="how-title">
-    <div class="wrap">
-      <p class="eyebrow">So funktioniert's</p>
-      <h2 id="how-title">Erst anfragen, <em>dann bezahlen</em></h2>
-      <p class="intro">Unser Tee wird auf Bestellung beschafft. Sie bezahlen erst, wenn wir Ihre Bestellung bestätigt haben.</p>
-      <ol class="steps">
+<section class="sec sec-paper" id="ablauf" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 class="h" id="how-title">Erst anfragen, <em>dann bezahlen</em></h2>
+    <p class="intro">Unser Tee wird auf Bestellung beschafft. Sie bezahlen erst, wenn wir Ihre Bestellung bestätigt haben.</p>
+    <ol class="steps steps-row">
         <li><span class="n" aria-hidden="true">1</span><span><strong>Anfrage senden</strong>Tee und Menge wählen, Formular absenden. Keine Zahlung, keine Kartendaten.</span></li>
         <li><span class="n" aria-hidden="true">2</span><span><strong>Wir bestätigen</strong>Wir beschaffen Ihren Tee und senden Ihnen Preis und Versandkosten für Ihr Land.</span></li>
         <li><span class="n" aria-hidden="true">3</span><span><strong>Sicher bezahlen</strong>Passt das Angebot, bezahlen Sie über einen sicheren Zahlungslink.</span></li>
         <li><span class="n" aria-hidden="true">4</span><span><strong>Lieferung</strong>Bis zu 5 Tage nach der Zahlung, mit Sendungsverfolgung.</span></li>
       </ol>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec" id="angebot" aria-labelledby="offer-title">
-    <div class="wrap">
-      <p class="eyebrow">Aus unserem Shop</p>
-      <h2 id="offer-title">Tee und <em>Zubehör</em></h2>
-      <div class="offer">
-        <div class="panel offer-card">
-          <img src="/images/caj-mali-square-360.jpg" width="360" height="360" loading="lazy" decoding="async" alt="Ein Bund getrockneter Çaj Mali neben einer Tasse Bergtee">
-          <div>
-            <h3>Çaj Mali, 50 g</h3>
-            <p class="price">€12,90 <small>zzgl. Versand, vor der Zahlung bestätigt</small></p>
-            <a href="/de/#request" class="btn btn-primary btn-sm">Diesen Tee anfragen</a>
-          </div>
-        </div>
-        <div class="panel offer-card">
-          <img src="/images/teapot-green-320.jpg" width="320" height="319" loading="lazy" decoding="async" alt="Gusseisen-Teekanne in Waldgrün">
-          <div>
-            <h3>Teekannen &amp; Kaffee</h3>
-            <p class="price"><small>Gusseisen-Teekannen und Utensilien für albanischen Kaffee, die wir empfehlen</small></p>
-            <a href="/de/essentials.html" class="btn btn-outline btn-sm">Zubehör ansehen</a>
-          </div>
+<section class="sec" id="angebot" aria-labelledby="offer-title">
+  <div class="wrap two">
+    <div>
+      <h2 class="h" id="offer-title">Dazu: <em>das Teedosen-Set</em></h2>
+      <p class="intro">Zwei Teedosen mit Deckel für losen Tee, eine hohe und eine kleine. Grün glasiert, passend zu unserem albanischen Bergtee.</p>
+    </div>
+    <div class="panel">
+      <div class="mini">
+        <img src="/images/teedosen-set-560.jpg" width="560" height="560" loading="lazy" decoding="async" alt="Zwei grün glasierte Teedosen mit Deckel, eine kleine und eine hohe">
+        <div>
+          <h3 class="h3">Teedosen-Set</h3>
+          <p class="price">39,00 € <small>Versand nach Deutschland inklusive, nur Deutschland</small></p>
         </div>
       </div>
+      <div class="actions"><a href="/de/teedosen-set/" class="btn btn-outline">Zum Teedosen-Set</a></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec community faq" id="faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <p class="eyebrow">Häufige Fragen</p>
-      <h2 id="faq-title">Gut zu <em>wissen</em></h2>
+<section class="sec sec-paper faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 class="h" id="faq-title">Gut zu <em>wissen</em></h2>
+    <div class="list">
       <details><summary>Muss ich bei der Anfrage schon bezahlen?</summary><p>Nein. Die Anfrage ist kostenlos und unverbindlich. Sie bezahlen erst, wenn Sie unser Angebot mit Preis und Versandkosten annehmen.</p></details>
       <details><summary>Was kostet der Versand nach Deutschland oder in die Schweiz?</summary><p>Das hängt vom Zielland ab. Wir nennen Ihnen die genauen Versandkosten per E-Mail, bevor Sie bezahlen. Bei Lieferungen in die Schweiz können zusätzlich Zoll und Einfuhrsteuern anfallen.</p></details>
       <details><summary>Wie lange dauert die Lieferung?</summary><p>Bis zu 5 Tage nach der Zahlung. Sendungsverfolgung und Ankunftsdetails erhalten Sie per E-Mail.</p></details>
       <details><summary>In welcher Sprache antworten Sie?</summary><p>Auf Deutsch, Albanisch oder Englisch. Wählen Sie im Formular einfach Ihre Sprache.</p></details>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec final" aria-labelledby="final-title">
-    <div class="wrap">
-      <h2 id="final-title">Çaj Mali <em>anfragen</em></h2>
-      <p class="intro">Unverbindlich, ohne Zahlung. Wir melden uns in der Regel innerhalb von 1–2 Werktagen.</p>
-      <div class="actions">
-        <a href="/de/#request" class="btn btn-primary">Zur Tee-Anfrage</a>
-        <a href="/de/#shop" class="btn btn-outline">Zum Shop</a>
-      </div>
-    </div>
-  </section>
+<section class="sec sec-red" aria-labelledby="final-title">
+  <div class="wrap">
+    <h2 class="h" id="final-title">Çaj Mali <em>anfragen</em></h2>
+    <p class="intro">Unverbindlich, ohne Zahlung. Wir melden uns in der Regel innerhalb von 1–2 Werktagen.</p>
+    <div class="actions" data-sticky-hide><a href="/de/#request" class="btn btn-gold">Zur Tee-Anfrage</a></div>
+  </div>
+</section>
 </main>
+
+<div class="sticky-cta is-hidden">
+  <p><b>Çaj Mali, 50 g</b>Keine Zahlung vor Bestätigung</p>
+  <a href="/de/#request" class="btn btn-gold">Tee anfragen</a>
+</div>
 
 <footer class="site-footer">
   <div class="footer-inner">
     <div>
       <div class="footer-logo">Besa <span>&amp;</span> Goods</div>
-      <p class="footer-tagline">Verwurzelt in Albanien. Ansässig in Barcelona.</p>
+      <p class="footer-tagline"><span class="de">Verwurzelt in Albanien. Ansässig in Barcelona.</span></p>
     </div>
     <ul class="footer-links">
-      <li><a href="/de/#shop">Shop</a></li>
-      <li><a href="/de/#shipping">Versand &amp; Rückgabe</a></li>
-      <li><a href="/de/#contact">Kontakt</a></li>
-      <li><a href="/de/impressum/">Impressum</a></li>
-      <li><a href="/de/widerruf/">Widerruf</a></li>
-      <li><a href="/de/agb/">AGB</a></li>
-      <li><a href="/de/privacy.html">Datenschutz</a></li>
-      <li><button type="button" data-cookie-settings>Cookie-Einstellungen</button></li>
+      <li class="de"><a href="/de/teedosen-set/">Teedosen-Set</a></li>
+      <li><a href="/de/#teas"><span class="de">Unser Tee</span></a></li>
+      <li><a href="/de/#about"><span class="de">Über uns</span></a></li>
+      <li><a href="/de/#shipping"><span class="de">Versand &amp; Rückgabe</span></a></li>
+      <li><a href="/de/#contact"><span class="de">Kontakt</span></a></li>
+      <li class="de"><a href="/de/impressum/">Impressum</a></li>
+      <li class="de"><a href="/de/widerruf/">Widerruf</a></li>
+      <li class="de"><a href="/de/agb/">AGB</a></li>
+      <li><a href="/de/privacy.html"><span class="de">Datenschutz</span></a></li>
+      <li><button type="button" data-cookie-settings><span class="de">Cookie-Einstellungen</span></button></li>
     </ul>
   </div>
-  <p class="footer-legal">© 2026 Besa Goods · Barcelona, Spanien</p>
+  <p class="footer-legal">© 2026 Besa Goods · <span class="de">Barcelona, Spanien</span></p>
 </footer>
 </body>
 </html>

@@ -17,7 +17,7 @@
     "No prices or budgets for Amazon items: the button just says 'Buy on Amazon'."
   ],
   "settings": {
-    "gift_section_enabled": true,
+    "gift_section_enabled": false,
     "default_marketplace": "de",
     "default_tag": "besagoods21-21"
   },
@@ -25,7 +25,7 @@
     {
       "id": "teapot-sotya-green",
       "status": "WAITING owner: amazon.de opens the cherry blossom colour; our card and photo show forest green",
-      "hidden": false,
+      "hidden": true,
       "asin": "B088M9R5VW",
       "legacy_link": "https://amzn.to/4fapJCQ",
       "category": "teapots",
@@ -74,7 +74,7 @@
     {
       "id": "tea-set-lumaland",
       "status": "ok (owner: keep current photo for now)",
-      "hidden": false,
+      "hidden": true,
       "asin": "B0734VHJG3",
       "legacy_link": "https://amzn.to/4whflzk",
       "category": "teapots",
@@ -123,7 +123,7 @@
     {
       "id": "teapot-tetsubin-hemp",
       "status": "ok",
-      "hidden": false,
+      "hidden": true,
       "asin": "B01N5JTAAD",
       "legacy_link": "https://amzn.to/4wOAQXV",
       "category": "teapots",
@@ -172,7 +172,7 @@
     {
       "id": "cezve-stainless-fino",
       "status": "ok (renamed to match amazon.de product)",
-      "hidden": false,
+      "hidden": true,
       "asin": "B004Z2OSO8",
       "legacy_link": "https://amzn.to/45aYJgx",
       "category": "coffee",
@@ -216,7 +216,7 @@
     {
       "id": "grinder-oxo-brew",
       "status": "ok (owner: keep current photo for now)",
-      "hidden": false,
+      "hidden": true,
       "asin": "B0GFFVSW7K",
       "legacy_link": "https://amzn.to/4w6DWqd",
       "category": "coffee",
@@ -260,7 +260,7 @@
     {
       "id": "espresso-cups-yhosseun",
       "status": "ok (renamed; colour on amazon.de may differ from the photo)",
-      "hidden": false,
+      "hidden": true,
       "asin": "B0DD3PNHTP",
       "legacy_link": "https://amzn.to/3T8QfUt",
       "category": "accessories",
@@ -304,7 +304,7 @@
     {
       "id": "serving-tray-copper",
       "status": "ok",
-      "hidden": false,
+      "hidden": true,
       "asin": "B079YTYM64",
       "legacy_link": "https://amzn.to/4vOdjpm",
       "category": "accessories",

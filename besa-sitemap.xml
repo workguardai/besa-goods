@@ -29,33 +29,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://besagoods.com/"/>
   </url>
   <url>
-    <loc>https://besagoods.com/essentials</loc>
-    <lastmod>2026-12-20</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/essentials"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/essentials"/>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://besagoods.com/sq/essentials"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://besagoods.com/essentials"/>
-  </url>
-  <url>
-    <loc>https://besagoods.com/de/essentials</loc>
-    <lastmod>2026-12-20</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/essentials"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/essentials"/>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://besagoods.com/sq/essentials"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://besagoods.com/essentials"/>
-  </url>
-  <url>
-    <loc>https://besagoods.com/sq/essentials</loc>
-    <lastmod>2026-12-20</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://besagoods.com/essentials"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://besagoods.com/de/essentials"/>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://besagoods.com/sq/essentials"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://besagoods.com/essentials"/>
-  </url>
-  <url>
     <loc>https://besagoods.com/privacy</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.2</priority>

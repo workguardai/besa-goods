@@ -10,23 +10,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600&amp;family=Poppins:wght@300;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/besa.css">
 <script src="/assets/besa.js" defer></script>
-<style>
-.legal-top{ background:var(--forest); padding:1rem 1.5rem; }
-.legal-top a{ font-family:var(--serif); font-weight:700; font-size:1.4rem; color:#fff; text-decoration:none; }
-.legal-top a span{ color:var(--gold2); }
-.legal{ max-width:760px; margin:0 auto; padding:2.5rem 1.5rem 4rem; }
-.legal h1{ font-family:var(--serif); font-weight:700; color:var(--forest); font-size:clamp(2rem,6vw,3rem); margin-bottom:1.2rem; }
-.legal h2{ font-family:var(--serif); font-weight:700; color:var(--forest); font-size:1.4rem; margin:2rem 0 .5rem; }
-.legal p, .legal li{ line-height:1.8; font-size:.95rem; margin-bottom:.6rem; }
-.legal ul{ padding-left:1.2rem; }
-.legal .box{ background:var(--parchment); border-left:3px solid var(--gold); padding:1rem 1.2rem; margin:1rem 0; }
-.legal a{ color:var(--forest); }
-</style>
 </head>
 <body>
-<header class="legal-top"><a href="/de/">Besa <span>&amp;</span> Goods</a></header>
-<main class="legal">
-<h1>Impressum</h1>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<!-- @header base=/de/ -->
+<main id="main">
+<div class="page-head"><h1>Impressum</h1></div>
+<div class="zig" aria-hidden="true"></div>
+<div class="legal">
 <h2>Anbieter</h2>
 <p>Besa Goods<br>Inhaber: Endrit Kola (Einzelunternehmer)<br>Placa del Mercat 24, pral 3<br>08018 Barcelona, Spanien</p>
 <p>Das Unternehmen ist als Einzelunternehmen in Portugal angemeldet.</p>
@@ -36,26 +27,9 @@
 <h2>Verbraucherstreitbeilegung</h2>
 <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 <h2>Haftung für Links</h2>
-<p>Unsere Seiten enthalten Links zu externen Websites (z. B. Amazon). Auf deren Inhalte haben wir keinen Einfluss. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
-<h2>Werbehinweis</h2>
-<p>Links zu Amazon sind Partnerlinks (Affiliate). Kaufen Sie darüber, erhalten wir eine Provision; für Sie ändert sich der Preis nicht.</p>
+<p>Unsere Seiten enthalten Links zu externen Websites. Auf deren Inhalte haben wir keinen Einfluss. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
+</div>
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div>
-      <div class="footer-logo">Besa <span>&amp;</span> Goods</div>
-      <p class="footer-tagline">Verwurzelt in Albanien.</p>
-    </div>
-    <ul class="footer-links">
-      <li><a href="/de/#shop">Shop</a></li>
-      <li><a href="/de/impressum/">Impressum</a></li>
-      <li><a href="/de/widerruf/">Widerruf</a></li>
-      <li><a href="/de/agb/">AGB</a></li>
-      <li><a href="/de/privacy.html">Datenschutz</a></li>
-      <li><button type="button" data-cookie-settings>Cookie-Einstellungen</button></li>
-    </ul>
-  </div>
-  <p class="footer-legal">© 2026 Besa Goods</p>
-</footer>
+<!-- @footer base=/de/ -->
 </body>
 </html>

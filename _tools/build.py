@@ -4,9 +4,9 @@
 Sources live in _src/ and contain every string three times (class="en" /
 "sq" / "de"). This script writes one clean page per language:
 
-    /index.html  /essentials.html  /privacy.html         (English, x-default)
-    /de/index.html  /de/essentials.html  /de/privacy.html
-    /sq/index.html  /sq/essentials.html  /sq/privacy.html
+    /index.html  /privacy.html             (English, x-default)
+    /de/index.html  /de/privacy.html
+    /sq/index.html  /sq/privacy.html
     /de/albanischer-bergtee/index.html                   (German ads landing page)
     /sitemap.xml (+ /besa-sitemap.xml copy)
 
@@ -34,7 +34,8 @@ OG_LOCALE = {'en': 'en_GB', 'de': 'de_DE', 'sq': 'sq_AL'}
 # source file, output file name, path as served by GitHub Pages, languages
 PAGES = [
     ('index.html', 'index.html', '', LANGS),
-    ('essentials.html', 'essentials.html', 'essentials', LANGS),
+    # Amazon section switched off (see CLAUDE.md). Uncomment to bring the page and its nav link back:
+    # ('essentials.html', 'essentials.html', 'essentials', LANGS),
     ('privacy.html', 'privacy.html', 'privacy', LANGS),
     ('albanischer-bergtee.html', 'albanischer-bergtee/index.html', 'albanischer-bergtee/', ['de']),
     ('teedosen-set.html', 'teedosen-set/index.html', 'teedosen-set/', ['de']),
@@ -151,7 +152,8 @@ def find(n, pred):
 
 # ── per-language transforms ────────────────────────────────────────────────
 def strip_other_languages(n, lang):
-    others = [l for l in LANGS if l != lang]
+    # "not-de" etc. drops a block in one language (the German home page has its own hero)
+    others = [l for l in LANGS if l != lang] + [f'not-{lang}']
     n.children = [c for c in n.children
                   if not (c.tag and any(o in c.classes() for o in others))]
     for c in n.children:
@@ -240,7 +242,7 @@ def json_ld(lang):
 # Old URLs used ?lang=sq|de. English pages send those (and visitors who chose a
 # language before) to the right language version. Crawlers have no storage, so
 # they only ever follow the explicit ?lang= redirect.
-REDIRECT_JS = """<script>(function(){try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('besa_lang'),l=(q==='de'||q==='sq')?q:(!q&&(s==='de'||s==='sq')?s:null);if(!l)return;var m={'/':'','/index.html':'','/essentials':'essentials.html','/essentials.html':'essentials.html','/privacy':'privacy.html','/privacy.html':'privacy.html'},p=m[location.pathname];if(p===undefined)return;location.replace('/'+l+'/'+p+location.hash);}catch(e){}})();</script>"""
+REDIRECT_JS = """<script>(function(){try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('besa_lang'),l=(q==='de'||q==='sq')?q:(!q&&(s==='de'||s==='sq')?s:null);if(!l)return;var m={'/':'','/index.html':'','/privacy':'privacy.html','/privacy.html':'privacy.html'},p=m[location.pathname];if(p===undefined)return;location.replace('/'+l+'/'+p+location.hash);}catch(e){}})();</script>"""
 
 
 # ── products from _data/products.json ──────────────────────────────────────
@@ -377,8 +379,31 @@ def gift_nav(href):
     return f'<li><a href="{href}" class="nav-gifts">{STAR}{tri(t)}</a></li>'
 
 
+def partial(name):
+    return open(os.path.join('_src', 'partials', name), encoding='utf-8').read()
+
+
+def site_chrome(source):
+    """Shared header and footer: <!-- @header base=./ --> and <!-- @footer base=/de/ -->.
+    base is the home page the links point to: ./ on multilingual pages, /de/ on German-only ones."""
+    essentials = any(src == 'essentials.html' for src, *_ in PAGES)
+    nav_ess = ('<li><a href="{{BASE}}essentials.html">' + tri({'en': 'Brew Essentials', 'sq': 'Aksesorë', 'de': 'Zubehör'})
+               + '</a></li>') if essentials else ''
+    aff = ''
+    if visible(PRODUCTS['products']):   # the disclosure returns together with the affiliate links
+        aff = ' · ' + tri({'en': 'As an Amazon Associate, Besa Goods earns from qualifying purchases.',
+                           'sq': 'Si partner i Amazon, Besa Goods fiton nga blerjet e kualifikuara.',
+                           'de': 'Als Amazon-Partner verdient Besa Goods an qualifizierten Verkäufen.'})
+
+    def fill(m):
+        t = partial(m.group(1) + '.html').replace('{{NAV_ESSENTIALS}}', nav_ess).replace('{{AFFILIATE}}', aff)
+        return t.replace('{{BASE}}', m.group(2)).rstrip()
+    return re.sub(r'<!-- @(header|footer) base=(\S+) -->', fill, source)
+
+
 def expand_placeholders(source):
-    own_tea_cards = source.count('data-cat="tea"')   # counted before any generated cards are added
+    source = site_chrome(source)
+    source = source.replace('<!-- @shop-section -->', partial('shop-section.html') if visible(PRODUCTS['products']) else '')
     def cards(m):
         args = dict(a.split('=', 1) for a in m.group(1).split())
         cats = args.get('category', 'all').split(',')
@@ -388,8 +413,7 @@ def expand_placeholders(source):
     source = source.replace('<!-- @gift-section -->', gift_section())
     source = source.replace('<!-- @gift-teaser -->', gift_teaser())
     source = re.sub(r'<!-- @gift-nav href=(\S+) -->', lambda m: gift_nav(m.group(1)), source)
-    # shop count = our own tea cards written in the source + visible Amazon products
-    source = source.replace('<!-- @product-count -->', str(own_tea_cards + len(visible(PRODUCTS['products']))))
+    source = source.replace('<!-- @product-count -->', str(len(visible(PRODUCTS['products']))))
     return source
 
 

@@ -18,266 +18,137 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600&amp;family=Poppins:wght@300;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/besa.css">
 <script src="/assets/besa.js" defer></script>
-<style>
-/* Product page (German): jar set, own checkout via Stripe, fulfilled by CJ. */
-.wrap { max-width:1100px; margin:0 auto; padding:0 1.5rem; }
-.eyebrow { font-size:0.68rem; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--moss); margin-bottom:0.6rem; }
-h1, h2 { font-family:var(--serif); font-weight:700; color:var(--forest); letter-spacing:-0.01em; line-height:1.05; }
-h1 em, h2 em { font-style:italic; font-weight:600; color:var(--earth); }
-p { line-height:1.8; }
-
-.lp-hero { display:grid; gap:2rem; align-items:center; padding-top:2.5rem; padding-bottom:3rem; }
-.lp-hero h1 { font-size:clamp(2.6rem, 8vw, 4.2rem); margin-bottom:0.9rem; }
-.lp-hero .lead { font-size:1rem; color:var(--muted); max-width:520px; margin-bottom:1.5rem; }
-.cities { display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin-bottom:1.5rem; }
-.cities li { font-size:0.74rem; font-weight:500; letter-spacing:0.06em; padding:6px 14px; border-radius:999px;
-  border:1px solid transparent; background:linear-gradient(#F7EDD3,#F7EDD3) padding-box, var(--prism) border-box; color:var(--ink); }
-.actions { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:0.75rem; }
-.note { font-size:0.76rem; color:var(--muted); }
-.lp-media { padding:12px; clip-path:var(--facet);
-  background:conic-gradient(from 200deg, var(--ice), var(--amethyst), var(--gold-pale), var(--mint), var(--ice)); }
-.lp-media img { width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; clip-path:var(--facet); }
-
-.trust { position:relative; background:var(--forest) var(--folk-gold); color:#fff; }
-.trust::before { content:''; position:absolute; left:0; right:0; top:0; height:1px; background:var(--prism); opacity:.7; }
-.trust ul { max-width:1100px; margin:0 auto; padding:1rem 1.5rem; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:0.75rem 1.5rem; }
-.trust li { font-size:0.8rem; line-height:1.45; color:rgba(255,255,255,.88); }
-.trust strong { display:block; color:#fff; font-weight:600; }
-
-.sec { padding:3.5rem 0; }
-.sec h2 { font-size:clamp(2rem, 6vw, 2.7rem); margin-bottom:0.8rem; }
-.sec .intro { color:var(--muted); max-width:640px; margin-bottom:1.75rem; }
-.two { display:grid; gap:1.25rem; }
-.panel { background:linear-gradient(#fff,#fff) padding-box, var(--prism-soft) border-box; border:1.5px solid transparent; border-radius:20px; padding:1.5rem; }
-.panel h3 { font-family:var(--serif); font-size:1.55rem; color:var(--forest); margin-bottom:0.5rem; line-height:1.1; }
-.panel p { font-size:0.88rem; color:var(--ink); margin-bottom:0.9rem; }
-.panel ul { list-style:none; display:flex; flex-direction:column; gap:8px; margin-bottom:1.1rem; }
-.panel li { display:flex; gap:10px; font-size:0.86rem; line-height:1.6; }
-.panel li::before { content:''; flex-shrink:0; width:9px; height:9px; margin-top:8px; background:var(--teal); transform:rotate(45deg); }
-.sq-line { font-family:var(--serif); font-style:italic; font-weight:600; font-size:1.15rem; color:var(--earth); margin-bottom:0.9rem; }
-.community { background:var(--parchment) var(--folk); }
-
-.steps { list-style:none; display:grid; gap:12px; }
-.steps li { display:flex; gap:14px; align-items:flex-start; background:rgba(255,255,255,.8); border:1px solid var(--border); border-radius:14px; padding:1rem; font-size:0.86rem; line-height:1.6; }
-.steps .n { flex-shrink:0; width:32px; height:32px; display:flex; align-items:center; justify-content:center; clip-path:var(--diamond);
-  background:linear-gradient(135deg, var(--ice), var(--amethyst)); color:var(--forest); font-family:var(--serif); font-weight:700; font-size:1.05rem; }
-.steps strong { color:var(--forest); font-weight:600; display:block; }
-
-.offer { display:grid; gap:1.25rem; }
-.offer-card { display:grid; grid-template-columns:110px 1fr; gap:1rem; align-items:center; }
-.offer-card img { width:110px; height:110px; object-fit:cover; border-radius:14px; }
-.offer-card h3 { margin-bottom:0.25rem; }
-.price { font-size:1.05rem; font-weight:600; margin-bottom:0.25rem; }
-.price small { font-size:0.72rem; font-weight:300; color:var(--light); }
-
-.faq details { background:#fff; border:1px solid var(--border); border-radius:14px; padding:0.9rem 1.1rem; margin-bottom:10px; }
-.faq summary { cursor:pointer; font-weight:500; color:var(--forest); font-size:0.92rem; }
-.faq details p { font-size:0.86rem; color:var(--ink); margin-top:0.6rem; }
-
-.final { text-align:center; background:var(--parchment) var(--folk); }
-.final .intro { margin-left:auto; margin-right:auto; }
-.final .actions { justify-content:center; }
-
-@media (min-width:900px) {
-  .wrap { padding:0 2rem; }
-  .lp-hero { grid-template-columns:1.05fr 1fr; gap:3rem; padding-top:3.5rem; padding-bottom:4rem; }
-  .trust ul { grid-template-columns:repeat(4,1fr); padding:1rem 2rem; }
-  .two, .offer { grid-template-columns:1fr 1fr; }
-  .steps { grid-template-columns:repeat(4,1fr); }
-  .steps li { flex-direction:column; }
-  .sec { padding:4.5rem 0; }
-  .panel { padding:2rem; }
-}
-@media (max-width:899px) {
-  .lp-media { order:-1; padding:8px; }
-  .lp-media img { aspect-ratio:16/10; }
-}
-
-.buybox { margin:1.25rem 0 0.5rem; }
-.bigprice { font-family:var(--serif); font-weight:700; font-size:2.6rem; color:var(--forest); line-height:1; }
-.bigprice small { font-family:'Poppins',sans-serif; font-weight:300; font-size:0.78rem; color:var(--muted); margin-left:6px; }
-.specs { width:100%; border-collapse:collapse; font-size:0.86rem; }
-.specs td { padding:8px 0; border-bottom:1px solid var(--border); vertical-align:top; }
-.specs td:first-child { color:var(--muted); width:42%; }
-/* Kilim-red hero (Dialed-inspired) */
-:root{ --kilim:#8E1F1B; --kilim-deep:#3B0B0A; --kilim-dark:#1C0605; }
-.hero{ position:relative; min-height:100vh; min-height:100svh; overflow:hidden; color:var(--cream);
-  background:radial-gradient(120% 90% at 70% 35%, #A6261F 0%, var(--kilim) 35%, var(--kilim-deep) 75%, var(--kilim-dark) 100%); }
-.hero::before{ content:''; position:absolute; inset:0; background:var(--folk-gold); opacity:.9; pointer-events:none; }
-.bar{ position:relative; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:1.1rem 1.5rem; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; }
-.bar a{ color:var(--cream); text-decoration:none; }
-.bar .logo{ font-family:var(--serif); font-weight:700; font-size:1.5rem; letter-spacing:0; text-transform:none; }
-.bar .logo span{ color:var(--gold2); }
-.big{ position:absolute; z-index:2; left:1.2rem; right:0; top:11vh; font-family:var(--serif); font-weight:700; text-transform:uppercase;
-  font-size:clamp(3.6rem,13vw,11.5rem); line-height:.86; letter-spacing:-.02em; color:var(--cream); margin:0; }
-.big em{ display:block; font-style:italic; font-weight:600; color:var(--gold2); text-transform:none; font-size:.42em; letter-spacing:0; margin-top:.12em; }
-.jar{ height:auto; position:absolute; z-index:3; right:8vw; top:17vh; width:min(27vw,340px); min-width:230px; aspect-ratio:4/5; object-fit:cover;
-  border-radius:999px 999px 28px 28px; border:3px solid var(--gold2); box-shadow:0 30px 70px rgba(0,0,0,.5), 0 0 0 10px rgba(221,185,78,.14); }
-.facts{ position:absolute; z-index:4; left:1.5rem; bottom:2rem; display:grid; gap:.9rem; max-width:300px; }
-.facts p{ margin:0; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:rgba(250,247,242,.85); }
-.facts p b{ display:block; font-family:var(--serif); font-size:1.5rem; letter-spacing:0; text-transform:none; color:var(--gold2); font-weight:700; }
-.buy{ position:absolute; z-index:6; right:1.5rem; bottom:1.5rem; width:min(360px,calc(100% - 3rem)); background:var(--cream); color:var(--ink); border-radius:6px; overflow:hidden; box-shadow:0 20px 50px rgba(0,0,0,.45); }
-.buy .in{ padding:1.1rem 1.2rem .9rem; }
-.buy h2{ font-family:var(--serif); font-size:1.7rem; margin:0 0 .15rem; color:var(--charcoal); line-height:1; }
-.buy .sub{ font-size:.78rem; color:var(--muted); margin:0 0 .7rem; }
-.buy .row{ display:flex; justify-content:space-between; font-size:.74rem; color:var(--muted); border-top:1px solid var(--border); padding-top:.6rem; }
-.buy .go{ display:grid; grid-template-columns:90px 1fr auto; align-items:center; background:var(--charcoal); color:var(--cream); text-decoration:none; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; font-weight:600; }
-.buy .go span{ padding:1rem 1.1rem; }
-.buy .go .q{ background:var(--earth); text-align:center; }
-.buy .go .p{ font-family:var(--serif); font-size:1.35rem; letter-spacing:0; }
-.strip{ background:var(--cream); }
-.strip ul{ max-width:1100px; margin:0 auto; padding:1.6rem 1.5rem; list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:1rem 1.5rem; }
-.strip li{ font-size:.82rem; color:var(--muted); line-height:1.5; border-left:2px solid var(--kilim); padding-left:.8rem; }
-.strip li strong{ display:block; color:var(--kilim); font-weight:600; }
-.detail-pair{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:1.4rem; max-width:560px; }
-.detail-img{ display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border-radius:18px; border:1.5px solid var(--border2); }
-.zig{ height:10px; background:var(--zigzag) repeat-x; background-color:var(--kilim-dark); }
-@media(max-width:800px){
- .big{ top:9vh; font-size:clamp(3rem,17vw,6rem); }
- .jar{ right:50%; transform:translateX(50%); top:30vh; width:min(62vw,260px); }
- .facts{ display:none }
- .buy{ right:1rem; left:1rem; bottom:1rem; width:auto; }
- .strip ul{ grid-template-columns:1fr 1fr }
-}
-.paynote{ font-size:.78rem; opacity:.85; margin:.6rem 0 0; text-align:center; }
-</style>
 </head>
 <body>
+<!-- Product page (German): jar set, own checkout via Stripe Payment Link, fulfilled by CJ.
+     Same hero and buy card as the German home page (_src/index.html); keep both in step. -->
 <a class="skip-link" href="#main">Zum Inhalt</a>
 
+<!-- @header base=/de/ -->
+
 <main id="main">
-<section class="hero" aria-labelledby="lp-title">
-  <div class="bar"><a class="logo" href="/de/" aria-label="Besa Goods">Besa <span>&amp;</span> Goods</a><a href="/de/#shop">Shop</a></div>
-  <h1 class="big" id="lp-title">Teedosen<br>Set<em>für Ihren losen Tee</em></h1>
-  <img class="jar" src="/images/teedosen-set.jpg" width="966" height="966" fetchpriority="high" alt="Zwei grün glasierte Teedosen, eine hohe und eine kleine, auf einem Holztisch">
-  <div class="facts">
-    <p><b>2 Dosen</b>Eine hohe, eine kleine</p>
-    <p><b>Mit Deckel</b>Für losen Tee</p>
-    <p><b>Versand inklusive</b>Lieferung nach Deutschland</p>
-  </div>
-  <div class="buy" id="kaufen">
-    <div class="in"><h2>Teedosen-Set</h2><p class="sub">Versand nach Deutschland inklusive. Lieferzeit ca. 2–3 Wochen.</p>
-      <div class="row"><span>Set aus 2 Dosen</span><span>14 Tage Widerruf</span></div></div>
-    <!-- https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02: Stripe Payment Link (EUR 39, shipping address DE only) -->
-    <a class="go" href="https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02" id="buy-set" rel="noopener"><span class="q">1 ×</span><span>Jetzt kaufen</span><span class="p">39,00 €</span></a>
-    <p class="paynote">Weiter zur Zahlungsseite von Stripe. Die Bestellung ist dort zahlungspflichtig.</p>
+<section class="hero" aria-labelledby="set-title">
+  <div class="hero-in">
+    <div class="hero-head">
+      <h1 class="big" id="set-title">Teedosen<br>Set<em>für Ihren losen Tee</em></h1>
+    </div>
+    <p class="hero-lead">Zwei Teedosen mit Deckel, eine hohe und eine kleine. Grün glasiert, passend zu unserem albanischen Bergtee.</p>
+    <img class="arch" src="/images/teedosen-set.jpg" srcset="/images/teedosen-set-560.jpg 560w, /images/teedosen-set.jpg 966w" sizes="(max-width:960px) 320px, 400px" width="966" height="966" fetchpriority="high" alt="Zwei grün glasierte Teedosen mit Deckel, eine kleine und eine hohe">
+    <ul class="hero-facts row">
+      <li><b>2 Dosen</b>Eine hohe, eine kleine</li>
+      <li><b>Mit Deckel</b>Für losen Tee</li>
+      <li><b>Versand inklusive</b>Lieferung nach Deutschland</li>
+    </ul>
+    <div class="buy" id="kaufen" data-sticky-hide>
+      <div class="buy-in">
+        <p class="buy-name">Teedosen-Set</p>
+        <p class="buy-sub">Versand nach Deutschland inklusive. Lieferzeit <span class="nw">ca. 2–3 Wochen.</span></p>
+        <div class="buy-row"><span>Set aus 2 Dosen</span><span>14 Tage Widerruf</span></div>
+      </div>
+      <!-- Stripe Payment Link (EUR 39, shipping address DE only) -->
+      <a class="buy-go" href="https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02" rel="noopener"><span class="q">1 ×</span><span>Jetzt kaufen</span><span class="p">39,00 €</span></a>
+      <p class="paynote">Weiter zur Zahlungsseite von Stripe. Die Bestellung ist dort zahlungspflichtig.</p>
+    </div>
   </div>
 </section>
-<div class="zig"></div>
-<section class="strip" aria-label="Das Wichtigste"><ul>
-  <li><strong>Lieferzeit</strong>Ca. 2–3 Wochen, mit Sendungsverfolgung</li>
-  <li><strong>Versand</strong>Im Preis enthalten, nur Deutschland</li>
-  <li><strong>Rückgabe</strong>14 Tage Widerrufsrecht</li>
-  <li><strong>Dazu</strong>Çaj Mali, albanischer Bergtee, auf Anfrage</li>
-</ul></section>
+<div class="zig" aria-hidden="true"></div>
+<section class="strip" aria-label="Das Wichtigste">
+  <ul>
+    <li><strong>Lieferzeit</strong>Ca. 2–3 Wochen, mit Sendungsverfolgung</li>
+    <li><strong>Versand</strong>Im Preis enthalten, nur Deutschland</li>
+    <li><strong>Rückgabe</strong>14 Tage Widerrufsrecht</li>
+    <li><strong>Dazu</strong>Çaj Mali, albanischer Bergtee, auf Anfrage</li>
+  </ul>
+</section>
 
-  <section class="sec community" id="details" aria-labelledby="details-title">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Das Set</p>
-        <h2 id="details-title">Gemacht für <em>losen Tee</em></h2>
-        <p class="intro">Wer losen Tee trinkt, braucht einen Platz dafür. Die Dosen schließen mit dem Deckel ab und stehen gut auf der Küchenablage. Das Set aus zwei Größen passt zu zwei Teesorten, etwa Çaj Mali und Ihrem Alltagstee.</p>
-<div class="detail-pair">
-          <img class="detail-img" src="/images/teedose-hoch.jpg" width="962" height="962" loading="lazy" decoding="async" alt="Hohe grün glasierte Teedose mit dunklem Deckel auf einem Tablett">
-          <img class="detail-img" src="/images/teedose-detail.jpg" width="958" height="958" loading="lazy" decoding="async" alt="Nahaufnahme einer grün glasierten kleinen Teedose mit Bambusdeckel">
-        </div>
-      </div>
-      <div class="panel">
-        <h3>Angaben zum Set</h3>
-        <table class="specs">
-          <!-- TODO after sample order: confirm lid material (tall jar lid looks dark, short jar lid looks bamboo), material (listing says ceramic in title, glass in spec), sizes, weights -->
-          <tr><td>Inhalt</td><td>1 hohe Dose, 1 kleine Dose, jeweils mit Deckel</td></tr>
-          <!-- TODO after sample order: add measured heights -->
-          <tr><td>Farbe</td><td>Grün, glasiert (leichte Farbunterschiede möglich)</td></tr>
-          <tr><td>Pflege</td><td>Von Hand reinigen, vor dem Befüllen gut trocknen</td></tr>
-        </table>
-      </div>
+<section class="sec sec-paper" id="details" aria-labelledby="details-title">
+  <div class="wrap two">
+    <div class="pair">
+      <img src="/images/teedose-hoch.jpg" width="962" height="962" loading="lazy" decoding="async" alt="Hohe grün glasierte Teedose mit dunklem Deckel auf einem Tablett">
+      <img src="/images/teedose-detail.jpg" width="958" height="958" loading="lazy" decoding="async" alt="Nahaufnahme einer grün glasierten kleinen Teedose mit Bambusdeckel">
     </div>
-  </section>
+    <div>
+      <h2 class="h" id="details-title">Gemacht für <em>losen Tee</em></h2>
+      <p class="intro">Wer losen Tee trinkt, braucht einen Platz dafür. Die Dosen schließen mit dem Deckel ab und stehen gut auf der Küchenablage. Das Set aus zwei Größen passt zu zwei Teesorten, etwa Çaj Mali und Ihrem Alltagstee.</p>
+      <table class="specs">
+        <!-- TODO after sample order: confirm lid material (tall jar lid looks dark, short jar lid looks bamboo), material (listing says ceramic in title, glass in spec), sizes, weights -->
+        <tr><td>Inhalt</td><td>1 hohe Dose, 1 kleine Dose, jeweils mit Deckel</td></tr>
+        <!-- TODO after sample order: add measured heights -->
+        <tr><td>Farbe</td><td>Grün, glasiert (leichte Farbunterschiede möglich)</td></tr>
+        <tr><td>Pflege</td><td>Von Hand reinigen, vor dem Befüllen gut trocknen</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
 
-  <section class="sec" id="lieferung" aria-labelledby="ship-title">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Lieferung &amp; Rückgabe</p>
-        <h2 id="ship-title">Ehrlich <em>vorab</em></h2>
-        <p class="intro">Das Set wird nach Ihrer Bestellung direkt von unserem Lieferpartner an Sie versendet. Deshalb dauert die Lieferung etwas länger als bei einem Lager in Deutschland.</p>
-      </div>
-      <div class="panel">
-        <ul>
+<section class="sec" id="lieferung" aria-labelledby="ship-title">
+  <div class="wrap two">
+    <div>
+      <h2 class="h" id="ship-title">Ehrlich <em>vorab</em></h2>
+      <p class="intro">Das Set wird nach Ihrer Bestellung direkt von unserem Lieferpartner an Sie versendet. Deshalb dauert die Lieferung etwas länger als bei einem Lager in Deutschland.</p>
+    </div>
+    <ul class="dots">
           <li><span><strong>Lieferzeit:</strong> ca. 2–3 Wochen nach Zahlungseingang (Bearbeitung 1–3 Werktage, Versand 5–15 Werktage).</span></li>
           <li><span><strong>Versandkosten:</strong> keine, im Preis enthalten. Lieferung nur nach Deutschland.</span></li>
           <li><span><strong>Zoll und Einfuhrsteuern:</strong> im Preis berücksichtigt. Sollte bei der Zustellung dennoch eine Gebühr anfallen, schreiben Sie uns.</span></li>
           <li><span><strong>Widerruf:</strong> 14 Tage ab Erhalt der Ware. Schreiben Sie uns einfach per E-Mail.</span></li>
           <li><span><strong>Beschädigt angekommen?</strong> Foto per E-Mail senden, wir ersetzen oder erstatten.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    </ul>
+  </div>
+</section>
 
-  <section class="sec community" id="tee" aria-labelledby="tee-title">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Dazu passend</p>
-        <h2 id="tee-title">Çaj Mali, <em>auf Anfrage</em></h2>
-        <p class="intro">Den passenden Inhalt für die Dose bekommen Sie bei uns: wild geernteter albanischer Bergtee. Er wird auf Bestellung beschafft, deshalb fragen Sie zuerst an. Bezahlt wird erst, wenn wir Preis und Versand bestätigt haben.</p>
-        <div class="actions">
-          <a href="/de/#request" class="btn btn-primary">Tee anfragen</a>
-          <a href="/de/albanischer-bergtee/" class="btn btn-outline">Mehr zum Tee</a>
-        </div>
-      </div>
-      <div class="panel offer-card">
+<section class="sec sec-paper" id="tee" aria-labelledby="tee-title">
+  <div class="wrap two">
+    <div>
+      <h2 class="h" id="tee-title">Çaj Mali, <em>auf Anfrage</em></h2>
+      <p class="intro">Den passenden Inhalt für die Dose bekommen Sie bei uns: wild geernteter albanischer Bergtee. Er wird auf Bestellung beschafft, deshalb fragen Sie zuerst an. Bezahlt wird erst, wenn wir Preis und Versand bestätigt haben.</p>
+    </div>
+    <div class="panel">
+      <div class="mini">
         <img src="/images/caj-mali-square-360.jpg" width="360" height="360" loading="lazy" decoding="async" alt="Ein Bund getrockneter Çaj Mali neben einer Tasse Bergtee">
         <div>
-          <h3>Çaj Mali, 50 g</h3>
+          <h3 class="h3">Çaj Mali, 50 g</h3>
           <p class="price">€12,90 <small>zzgl. Versand, vor der Zahlung bestätigt</small></p>
         </div>
       </div>
+      <div class="actions">
+        <a href="/de/#request" class="btn btn-primary">Tee anfragen</a>
+        <a href="/de/albanischer-bergtee/" class="btn btn-outline">Mehr zum Tee</a>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec faq" id="faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <p class="eyebrow">Häufige Fragen</p>
-      <h2 id="faq-title">Gut zu <em>wissen</em></h2>
+<section class="sec faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 class="h" id="faq-title">Gut zu <em>wissen</em></h2>
+    <div class="list">
       <details><summary>Wie lange dauert die Lieferung?</summary><p>Rechnen Sie mit ca. 2–3 Wochen nach der Zahlung. Sobald das Paket unterwegs ist, erhalten Sie eine E-Mail mit Sendungsverfolgung.</p></details>
       <details><summary>Zahle ich Versand, Zoll oder Steuern extra?</summary><p>Nein. Der Preis von 39,00 € enthält den Versand nach Deutschland. Zoll und Einfuhrsteuern sind im Preis berücksichtigt. Sollte bei der Zustellung dennoch eine Gebühr anfallen, schreiben Sie uns.</p></details>
       <details><summary>Kann ich die Dosen zurückgeben?</summary><p>Ja. Sie haben 14 Tage ab Erhalt Zeit, die Bestellung zu widerrufen. Schreiben Sie uns kurz per E-Mail, wir nennen Ihnen die Rücksendeadresse.</p></details>
       <details><summary>Sind die Dosen für Lebensmittel geeignet?</summary><p>Sie sind für trockene Lebensmittel wie Tee und Kräuter gedacht. Vor dem ersten Befüllen einmal mit warmem Wasser ausspülen und gut trocknen lassen.</p></details>
       <details><summary>Liefern Sie auch in andere Länder?</summary><p>Im Moment nur nach Deutschland. Für Çaj Mali nennen wir Ihnen per Anfrage die Versandkosten Ihres Landes.</p></details>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec final" aria-labelledby="final-title">
-    <div class="wrap">
-      <h2 id="final-title">Teedosen-Set <em>bestellen</em></h2>
-      <p class="intro">39,00 € inkl. Versand nach Deutschland, Lieferzeit ca. 2–3 Wochen.</p>
-      <div class="actions">
-        <a href="https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02" class="btn btn-primary" rel="noopener">Jetzt kaufen</a>
-        <a href="/de/#shop" class="btn btn-outline">Zum Shop</a>
-      </div>
-      <p class="paynote">Weiter zur Zahlungsseite von Stripe. Die Bestellung ist dort zahlungspflichtig.</p>
+<section class="sec sec-red" aria-labelledby="final-title">
+  <div class="wrap">
+    <h2 class="h" id="final-title">Teedosen-Set <em>bestellen</em></h2>
+    <p class="intro">39,00 € inkl. Versand nach Deutschland, Lieferzeit ca. 2–3 Wochen.</p>
+    <div class="actions" data-sticky-hide>
+      <a href="https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02" class="btn btn-gold" rel="noopener">Jetzt kaufen</a>
     </div>
-  </section>
+    <p class="intro">Weiter zur Zahlungsseite von Stripe. Die Bestellung ist dort zahlungspflichtig.</p>
+  </div>
+</section>
 </main>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div>
-      <div class="footer-logo">Besa <span>&amp;</span> Goods</div>
-      <p class="footer-tagline">Verwurzelt in Albanien.</p>
-    </div>
-    <ul class="footer-links">
-      <li><a href="/de/#shop">Shop</a></li>
-      <li><a href="/de/#shipping">Versand &amp; Rückgabe</a></li>
-      <li><a href="/de/#contact">Kontakt</a></li>
-      <li><a href="/de/impressum/">Impressum</a></li>
-      <li><a href="/de/widerruf/">Widerruf</a></li>
-      <li><a href="/de/agb/">AGB</a></li>
-      <li><a href="/de/privacy.html">Datenschutz</a></li>
-      <li><button type="button" data-cookie-settings>Cookie-Einstellungen</button></li>
-    </ul>
-  </div>
-  <p class="footer-legal">© 2026 Besa Goods</p>
-</footer>
+<div class="sticky-cta is-hidden">
+  <p><b>Teedosen-Set</b>39,00 € inkl. Versand</p>
+  <a href="#kaufen" class="btn btn-gold">Zum Set</a>
+</div>
+
+<!-- @footer base=/de/ -->
 </body>
 </html>
