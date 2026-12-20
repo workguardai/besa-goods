@@ -101,69 +101,73 @@ p { line-height:1.8; }
 .specs { width:100%; border-collapse:collapse; font-size:0.86rem; }
 .specs td { padding:8px 0; border-bottom:1px solid var(--border); vertical-align:top; }
 .specs td:first-child { color:var(--muted); width:42%; }
+/* Kilim-red hero (Dialed-inspired) */
+:root{ --kilim:#8E1F1B; --kilim-deep:#3B0B0A; --kilim-dark:#1C0605; }
+.hero{ position:relative; min-height:100vh; min-height:100svh; overflow:hidden; color:var(--cream);
+  background:radial-gradient(120% 90% at 70% 35%, #A6261F 0%, var(--kilim) 35%, var(--kilim-deep) 75%, var(--kilim-dark) 100%); }
+.hero::before{ content:''; position:absolute; inset:0; background:var(--folk-gold); opacity:.9; pointer-events:none; }
+.bar{ position:relative; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:1.1rem 1.5rem; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; }
+.bar a{ color:var(--cream); text-decoration:none; }
+.bar .logo{ font-family:var(--serif); font-weight:700; font-size:1.5rem; letter-spacing:0; text-transform:none; }
+.bar .logo span{ color:var(--gold2); }
+.big{ position:absolute; z-index:2; left:1.2rem; right:0; top:11vh; font-family:var(--serif); font-weight:700; text-transform:uppercase;
+  font-size:clamp(3.6rem,13vw,11.5rem); line-height:.86; letter-spacing:-.02em; color:var(--cream); margin:0; }
+.big em{ display:block; font-style:italic; font-weight:600; color:var(--gold2); text-transform:none; font-size:.42em; letter-spacing:0; margin-top:.12em; }
+.jar{ position:absolute; z-index:3; right:8vw; top:17vh; width:min(27vw,340px); min-width:230px; aspect-ratio:4/5; object-fit:cover;
+  border-radius:999px 999px 28px 28px; border:3px solid var(--gold2); box-shadow:0 30px 70px rgba(0,0,0,.5), 0 0 0 10px rgba(221,185,78,.14); }
+.facts{ position:absolute; z-index:4; left:1.5rem; bottom:2rem; display:grid; gap:.9rem; max-width:300px; }
+.facts p{ margin:0; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:rgba(250,247,242,.85); }
+.facts p b{ display:block; font-family:var(--serif); font-size:1.5rem; letter-spacing:0; text-transform:none; color:var(--gold2); font-weight:700; }
+.buy{ position:absolute; z-index:6; right:1.5rem; bottom:1.5rem; width:min(360px,calc(100% - 3rem)); background:var(--cream); color:var(--ink); border-radius:6px; overflow:hidden; box-shadow:0 20px 50px rgba(0,0,0,.45); }
+.buy .in{ padding:1.1rem 1.2rem .9rem; }
+.buy h2{ font-family:var(--serif); font-size:1.7rem; margin:0 0 .15rem; color:var(--charcoal); line-height:1; }
+.buy .sub{ font-size:.78rem; color:var(--muted); margin:0 0 .7rem; }
+.buy .row{ display:flex; justify-content:space-between; font-size:.74rem; color:var(--muted); border-top:1px solid var(--border); padding-top:.6rem; }
+.buy .go{ display:grid; grid-template-columns:90px 1fr auto; align-items:center; background:var(--charcoal); color:var(--cream); text-decoration:none; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; font-weight:600; }
+.buy .go span{ padding:1rem 1.1rem; }
+.buy .go .q{ background:var(--earth); text-align:center; }
+.buy .go .p{ font-family:var(--serif); font-size:1.35rem; letter-spacing:0; }
+.strip{ background:var(--cream); }
+.strip ul{ max-width:1100px; margin:0 auto; padding:1.6rem 1.5rem; list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:1rem 1.5rem; }
+.strip li{ font-size:.82rem; color:var(--muted); line-height:1.5; border-left:2px solid var(--kilim); padding-left:.8rem; }
+.strip li strong{ display:block; color:var(--kilim); font-weight:600; }
+.zig{ height:10px; background:var(--zigzag) repeat-x; background-color:var(--kilim-dark); }
+@media(max-width:800px){
+ .big{ top:9vh; font-size:clamp(3rem,17vw,6rem); }
+ .jar{ right:50%; transform:translateX(50%); top:30vh; width:min(62vw,260px); }
+ .facts{ display:none }
+ .buy{ right:1rem; left:1rem; bottom:1rem; width:auto; }
+ .strip ul{ grid-template-columns:1fr 1fr }
+}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
 
-<header class="site-header">
-  <div class="header-row">
-    <a href="/de/" class="nav-logo" aria-label="Besa Goods">
-      <span class="logo-eagle" aria-hidden="true">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2L13 7H17L14 10.5L15.5 15L10 12L4.5 15L6 10.5L3 7H7L10 2Z" fill="white" opacity="0.9"/></svg>
-      </span>
-      <span class="logo-name">Besa <span>&amp;</span> Goods</span>
-    </a>
-    <nav class="header-nav" aria-label="Hauptmenü">
-      <ul class="nav-links">
-        <li><a href="#details">Details</a></li>
-        <li><a href="#lieferung">Lieferung &amp; Rückgabe</a></li>
-        <li><a href="#tee">Dazu: Bergtee</a></li>
-        <li><a href="#faq">Fragen</a></li>
-        <li><a href="/de/#shop">Shop</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <div class="lang-toggle" role="group" aria-label="Sprache">
-        <a class="lang-btn" href="/" hreflang="en" lang="en">EN</a>
-        <a class="lang-btn" href="/sq/" hreflang="sq" lang="sq">SQ</a>
-        <a class="lang-btn" href="/de/teedosen-set/" hreflang="de" lang="de" aria-current="page">DE</a>
-      </div>
-      <a href="#kaufen" class="btn btn-primary header-cta">Zum Set</a>
-    </div>
-  </div>
-</header>
-
 <main id="main">
-  <section class="wrap lp-hero" aria-labelledby="lp-title">
-    <div>
-      <p class="eyebrow">Für losen Tee · Bambusdeckel · Set aus 2 Dosen</p>
-      <h1 id="lp-title">Teedosen-Set, <em>für Ihren losen Tee</em></h1>
-      <p class="lead">Zwei Dosen mit Bambusdeckel, eine hohe und eine kleine. Für Bergtee, Kräuter und losen Tee, damit er trocken bleibt und gut aussieht. Versand nach Deutschland ist im Preis enthalten.</p>
-      <div class="buybox" id="kaufen">
-        <p class="bigprice">39,00 €<small>Set aus 2 Dosen · inkl. Versand nach Deutschland</small></p>
-      </div>
-      <div class="actions">
-        <!-- REPLACE_WITH_STRIPE_LINK: Stripe Payment Link (EUR 39, shipping address DE only) -->
-        <a href="REPLACE_WITH_STRIPE_LINK" class="btn btn-primary" id="buy-set" rel="noopener">Zur Kasse</a>
-        <a href="#lieferung" class="btn btn-outline">Lieferzeit ansehen</a>
-      </div>
-      <p class="note">Lieferzeit ca. 2–3 Wochen · Sendungsverfolgung per E-Mail · 14 Tage Widerrufsrecht</p>
-    </div>
-    <div class="lp-media">
-      <img src="/images/teedose-kurz.jpg" width="824" height="692" fetchpriority="high"
-        alt="Teedose mit Bambusdeckel in Grün, glasiert">
-    </div>
-  </section>
-
-  <section class="trust" aria-label="Das Wichtigste">
-    <ul>
-      <li><strong>Set aus 2 Dosen</strong>Eine hohe, eine kleine</li>
-      <li><strong>Bambusdeckel</strong>Verschließbar für losen Tee</li>
-      <li><strong>Versand inklusive</strong>Nach Deutschland</li>
-      <li><strong>Lieferzeit</strong>Ca. 2–3 Wochen, mit Sendungsverfolgung</li>
-    </ul>
-  </section>
+<section class="hero" aria-labelledby="lp-title">
+  <div class="bar"><a class="logo" href="/de/" aria-label="Besa Goods">Besa <span>&amp;</span> Goods</a><a href="/de/#shop">Shop</a></div>
+  <h1 class="big" id="lp-title">Teedosen<br>Set<em>für Ihren losen Tee</em></h1>
+  <img class="jar" src="/images/teedose-kurz.jpg" width="824" height="692" fetchpriority="high" alt="Teedose mit Bambusdeckel, grün glasiert">
+  <div class="facts">
+    <p><b>2 Dosen</b>Eine hohe, eine kleine</p>
+    <p><b>Bambusdeckel</b>Für losen Tee</p>
+    <p><b>Versand inklusive</b>Lieferung nach Deutschland</p>
+  </div>
+  <div class="buy" id="kaufen">
+    <div class="in"><h2>Teedosen-Set</h2><p class="sub">Versand nach Deutschland inklusive. Lieferzeit ca. 2–3 Wochen.</p>
+      <div class="row"><span>Set aus 2 Dosen</span><span>14 Tage Widerruf</span></div></div>
+    <!-- REPLACE_WITH_STRIPE_LINK: Stripe Payment Link (EUR 39, shipping address DE only) -->
+    <a class="go" href="REPLACE_WITH_STRIPE_LINK" id="buy-set" rel="noopener"><span class="q">1 ×</span><span>Zur Kasse</span><span class="p">39,00 €</span></a>
+  </div>
+</section>
+<div class="zig"></div>
+<section class="strip" aria-label="Das Wichtigste"><ul>
+  <li><strong>Lieferzeit</strong>Ca. 2–3 Wochen, mit Sendungsverfolgung</li>
+  <li><strong>Versand</strong>Im Preis enthalten, nur Deutschland</li>
+  <li><strong>Rückgabe</strong>14 Tage Widerrufsrecht</li>
+  <li><strong>Dazu</strong>Çaj Mali, albanischer Bergtee, auf Anfrage</li>
+</ul></section>
 
   <section class="sec community" id="details" aria-labelledby="details-title">
     <div class="wrap two">
