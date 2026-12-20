@@ -141,6 +141,7 @@ p { line-height:1.8; }
  .buy{ right:1rem; left:1rem; bottom:1rem; width:auto; }
  .strip ul{ grid-template-columns:1fr 1fr }
 }
+.paynote{ font-size:.78rem; opacity:.85; margin:.6rem 0 0; text-align:center; }
 </style>
 </head>
 <body>
@@ -159,8 +160,9 @@ p { line-height:1.8; }
   <div class="buy" id="kaufen">
     <div class="in"><h2>Teedosen-Set</h2><p class="sub">Versand nach Deutschland inklusive. Lieferzeit ca. 2–3 Wochen.</p>
       <div class="row"><span>Set aus 2 Dosen</span><span>14 Tage Widerruf</span></div></div>
-    <!-- REPLACE_WITH_STRIPE_LINK: Stripe Payment Link (EUR 39, shipping address DE only) -->
-    <a class="go" href="REPLACE_WITH_STRIPE_LINK" id="buy-set" rel="noopener"><span class="q">1 ×</span><span>Zur Kasse</span><span class="p">39,00 €</span></a>
+    <!-- https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02: Stripe Payment Link (EUR 39, shipping address DE only) -->
+    <a class="go" href="https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02" id="buy-set" rel="noopener"><span class="q">1 ×</span><span>Jetzt kaufen</span><span class="p">39,00 €</span></a>
+    <p class="paynote">Weiter zur Zahlungsseite von Stripe. Die Bestellung ist dort zahlungspflichtig.</p>
   </div>
 </section>
 <div class="zig"></div>
@@ -252,9 +254,10 @@ p { line-height:1.8; }
       <h2 id="final-title">Teedosen-Set <em>bestellen</em></h2>
       <p class="intro">39,00 € inkl. Versand nach Deutschland, Lieferzeit ca. 2–3 Wochen.</p>
       <div class="actions">
-        <a href="REPLACE_WITH_STRIPE_LINK" class="btn btn-primary" rel="noopener">Zur Kasse</a>
+        <a href="https://buy.stripe.com/28EeVd8wO3hZ8Cp7Oh4gg02" class="btn btn-primary" rel="noopener">Jetzt kaufen</a>
         <a href="/de/#shop" class="btn btn-outline">Zum Shop</a>
       </div>
+      <p class="paynote">Weiter zur Zahlungsseite von Stripe. Die Bestellung ist dort zahlungspflichtig.</p>
     </div>
   </section>
 </main>
